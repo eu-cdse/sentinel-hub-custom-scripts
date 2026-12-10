@@ -1,0 +1,29 @@
+{{ define "main" }}
+    <h2>{{ .Title }}</h2>
+    {{ .Content }}
+    {{/* Distance terms ("10m", "7km") first, ordered by length; everything else alphabetical. */}}
+    {{ $distances := slice }}
+    {{ $others := slice }}
+    {{ range $term := .Data.Terms.Alphabetical }}
+        {{ with findRESubmatch `^(\d+(?:\.\d+)?)\s*(k?m)$` (lower $term.Page.Data.Term) 1 }}
+            {{ $groups := index . 0 }}
+            {{ $metres := float (index $groups 1) }}
+            {{ if eq (index $groups 2) "km" }}
+                {{ $metres = mul $metres 1000 }}
+            {{ end }}
+            {{ $distances = $distances | append (dict "metres" $metres "term" $term) }}
+        {{ else }}
+            {{ $others = $others | append (dict "term" $term) }}
+        {{ end }}
+    {{ end }}
+    <ul class="term-list">
+        {{ range sort $distances "metres" | append $others }}
+            {{ with .term }}
+                <li>
+                    <a href="{{ .Page.RelPermalink }}">{{ .Page.Data.Term }}</a>
+                    <span class="count">{{ .Count }}</span>
+                </li>
+            {{ end }}
+        {{ end }}
+    </ul>
+{{ end }}
