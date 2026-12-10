@@ -139,6 +139,58 @@ const addTabClickEventHandler = () => {
             document.getElementById(tabId).classList.add("selected");
         }),
     );
+
+    const tabContainers = document.querySelectorAll(".tab-buttons-container");
+    
+    tabContainers.forEach(container => {
+        const leftBtn = container.querySelector(".scroll-btn.left");
+        const rightBtn = container.querySelector(".scroll-btn.right");
+        const tabList = container.querySelector(".tab-buttons");
+
+        if (leftBtn && rightBtn && tabList) {
+            const updateScrollButtons = () => {
+                // Check if the tabs take up more space than the container has
+                const hasOverflow = tabList.scrollWidth > tabList.clientWidth;
+                
+                if (!hasOverflow) {
+                    leftBtn.classList.add('hidden');
+                    rightBtn.classList.add('hidden');
+                    return;
+                } else {
+                    leftBtn.classList.remove('hidden');
+                    rightBtn.classList.remove('hidden');
+                }
+                
+                // Disable/enable left button based on scroll position
+                if (tabList.scrollLeft <= 1) {
+                    leftBtn.disabled = true;
+                } else {
+                    leftBtn.disabled = false;
+                }
+
+                // Disable/enable right button based on scroll position
+                // Use a larger tolerance (e.g. 2px) to account for fractional pixel rounding errors
+                if (Math.ceil(tabList.scrollLeft + tabList.clientWidth) >= tabList.scrollWidth - 2) {
+                    rightBtn.disabled = true;
+                } else {
+                    rightBtn.disabled = false;
+                }
+            };
+            // Run on initial load
+            updateScrollButtons();
+            // Run whenever the user scrolls horizontally
+            tabList.addEventListener("scroll", updateScrollButtons);
+            // Run whenever the window is resized (e.g. rotating a mobile device)
+            window.addEventListener("resize", updateScrollButtons);
+            leftBtn.addEventListener("click", () => {
+                tabList.scrollBy({ left: -150, behavior: 'smooth' });
+            });
+
+            rightBtn.addEventListener("click", () => {
+                tabList.scrollBy({ left: 150, behavior: 'smooth' });
+            });
+        }
+    });
 };
 
 const addFiltering = () => {

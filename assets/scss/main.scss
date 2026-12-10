@@ -202,14 +202,55 @@ pre {
     cursor: pointer;
 }
 .code-section {
+    .tab-buttons-container {
+        display: flex;
+        align-items: center;
+        background-color: #f0f0f0;
+
+        .scroll-btn {
+            background-color: #d0d0f0;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-weight: bold;
+            flex-shrink: 0;
+            transition: opacity 0.2s;
+
+            &:hover:not(:disabled) {
+                background-color: #b0b0d0;
+            }
+
+            &:disabled {
+                opacity: 0.3;
+                cursor: not-allowed;
+            }
+
+            &.hidden {
+                display: none;
+            }
+        }
+    }
+
     .tab-buttons {
         display: flex;
         flex-direction: row;
+        overflow-x: auto;
+        scroll-behavior: smooth;
+        flex-grow: 1;
+        
+        /* Hide scrollbar for a cleaner look when using arrow buttons */
+        -ms-overflow-style: none;  /* IE and Edge */
+        scrollbar-width: none;  /* Firefox */
+        &::-webkit-scrollbar {
+            display: none; /* Chrome, Safari and Opera */
+        }
 
         .tab-button {
             background-color: #f0f0f0;
             padding: 10px;
             cursor: pointer;
+            flex-shrink: 0;
+            white-space: nowrap;
         }
         .tab-button.selected {
             background-color: #d0d0f0;
