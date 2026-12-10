@@ -5,9 +5,13 @@
         {{ range $key, $value := site.Taxonomies }}
             {{ if isset $.Page.Params $key }}
                 <div class="bullet">
-                    <span class="taxonomy">{{ $key }}</span>:
-                    {{ range index $.Page.Params $key }}
-                        <span class="term">{{ . }}</span>
+                    {{ with site.GetPage $key }}
+                        <a class="taxonomy" href="{{ .RelPermalink }}">{{ $key }}</a>:
+                    {{ else }}
+                        <span class="taxonomy">{{ $key }}</span>:
+                    {{ end }}
+                    {{ range $.Page.GetTerms $key }}
+                        <a class="term" href="{{ .RelPermalink }}">{{ .Data.Term }}</a>
                     {{ end }}
                 </div>
             {{ end }}

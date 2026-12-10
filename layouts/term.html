@@ -1,0 +1,13 @@
+{{ define "main" }}
+    <h2>
+        <a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a>: {{ .Data.Term }}
+    </h2>
+    {{ .Content }}
+    <ul class="script-list">
+        {{ range .Pages.ByTitle }}
+            <li>
+                <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            </li>
+        {{ end }}
+    </ul>
+{{ end }}
