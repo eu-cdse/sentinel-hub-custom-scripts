@@ -19,13 +19,14 @@
     </div>
     <div class="code-section">
         <div class="tab-buttons-container">
-            <button class="scroll-btn left" aria-label="Scroll left">&lt;</button>
+            <button type="button" class="scroll-btn left hidden" aria-label="Scroll left">&lt;</button>
             <div class="tab-buttons">
                 {{ if isset .Params "evalscripts" }}
                     {{ $firstEval := index .Params.evalscripts 0 }}
                     {{ range .Params.evalscripts }}
-                        <div class="tab-button{{ if eq $firstEval . }} selected{{ end }}"
-                             id="{{ . }}">{{ . }}</div>
+                        <button type="button"
+                                class="tab-button{{ if eq $firstEval . }} selected{{ end }}"
+                                id="{{ . }}">{{ . }}</button>
                     {{ end }}
                 {{ end }}
                 {{ if isset .Params "process-graphs" }}
@@ -33,12 +34,15 @@
                     {{ $processGraphs := index .Params "process-graphs" }}
                     {{ $firstGraph := index $processGraphs 0 }}
                     {{ range $processGraphs }}
-                        <div class="tab-button{{ if and (eq $firstGraph .) (not $issetEval) }} selected{{ end }}"
-                             id="{{ . }}">{{ . }}</div>
+                        <button type="button"
+                                class="tab-button{{ if and (eq $firstGraph .) (not $issetEval) }} selected{{ end }}"
+                                id="{{ . }}">{{ . }}</button>
                     {{ end }}
                 {{ end }}
             </div>
-            <button class="scroll-btn right" aria-label="Scroll right">&gt;</button>
+            <button type="button"
+                    class="scroll-btn right hidden"
+                    aria-label="Scroll right">&gt;</button>
         </div>
         <div class="tabs">
             {{ if isset .Params "evalscripts" }}

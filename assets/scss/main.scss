@@ -208,7 +208,7 @@ pre {
         background-color: #f0f0f0;
 
         .scroll-btn {
-            background-color: #d0d0f0;
+            background-color: #e0e0e0;
             border: none;
             padding: 10px 15px;
             cursor: pointer;
@@ -217,7 +217,7 @@ pre {
             transition: opacity 0.2s;
 
             &:hover:not(:disabled) {
-                background-color: #b0b0d0;
+                background-color: #c8c8c8;
             }
 
             &:disabled {
@@ -235,22 +235,28 @@ pre {
         display: flex;
         flex-direction: row;
         overflow-x: auto;
-        scroll-behavior: smooth;
         flex-grow: 1;
-        
-        /* Hide scrollbar for a cleaner look when using arrow buttons */
-        -ms-overflow-style: none;  /* IE and Edge */
-        scrollbar-width: none;  /* Firefox */
+
+        /* Hide the scrollbar; the arrow buttons are used for scrolling instead */
+        scrollbar-width: none;
         &::-webkit-scrollbar {
-            display: none; /* Chrome, Safari and Opera */
+            display: none;
         }
 
         .tab-button {
             background-color: #f0f0f0;
+            border: none;
+            color: inherit;
+            font: inherit;
             padding: 10px;
             cursor: pointer;
             flex-shrink: 0;
             white-space: nowrap;
+
+            &:focus-visible {
+                outline: 2px solid #5050a0;
+                outline-offset: -2px;
+            }
         }
         .tab-button.selected {
             background-color: #d0d0f0;
