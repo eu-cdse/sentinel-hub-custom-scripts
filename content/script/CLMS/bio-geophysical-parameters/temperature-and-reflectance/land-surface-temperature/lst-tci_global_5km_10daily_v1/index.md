@@ -1,0 +1,39 @@
+---
+title: LST (TCI) 2017-2021 (raster 5 km), global, 10-daily – version 1
+evalscripts:
+    - tci.js
+default:
+    - default
+domains:
+    - climate
+data-sources:
+    - CLMS
+resolutions:
+    - 5km
+examples:
+    - zoom: 10
+      lat: 46.04357
+      lng: 14.53182
+      datasetId: COPERNICUS_CLMS_LST_5KM_10DAILY_V1
+      additionalQueryParams:
+          - - themeId
+            - DEFAULT-THEME
+          - - clmsSelectedPath
+            - Land Surface Temperature
+          - - clmsSelectedCollection
+            - COPERNICUS_CLMS_LST_5KM_10DAILY_V1
+---
+
+## General description of the script
+
+Provides a statistical overview of the land surface temperature over each 10-day compositing period regardless of any specific hour and every geostationary sensor image pixel. The data are available at global scale in the spatial resolution of about 5 km and covers the period from January 2017 to January 2021.
+
+[Official documentation](https://land.copernicus.eu/en/products/temperature-and-reflectance/10-daily-land-surface-temperature-thermal-condition-index-global-v1-0-5km)
+
+## Layers
+
+### TCI
+
+Script: `tci.js`
+
+Thermal Condition Index for the 10-day composite period
