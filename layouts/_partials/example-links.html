@@ -5,10 +5,19 @@
     <section id="example-links">
         <h2>Evaluate and visualize</h2>
         {{ range . }}
-            {{ $params := dict "zoom" (string .zoom) "lat" (string .lat) "lng" (string .lng) "datasetId" .datasetId "fromTime" .fromTime "toTime" .toTime }}
+            {{ $params := dict "zoom" (string .zoom) "lat" (string .lat) "lng" (string .lng) "datasetId" .datasetId }}
+            {{/* Dates are optional: without them the Browser opens the dataset without a set date */}}
+            {{ with .fromTime }}
+                {{ $params = merge $params (dict "fromTime" .) }}
+            {{ end }}
+            {{ with .toTime }}
+                {{ $params = merge $params (dict "toTime" .) }}
+            {{ end }}
             {{/* Compare dates only: a single day is stored as 00:00 to 23:59 */}}
-            {{ if ne (substr .fromTime 0 10) (substr .toTime 0 10) }}
-                {{ $params = merge $params (dict "dateMode" "TIME RANGE") }}
+            {{ if and .fromTime .toTime }}
+                {{ if ne (substr .fromTime 0 10) (substr .toTime 0 10) }}
+                    {{ $params = merge $params (dict "dateMode" "TIME RANGE") }}
+                {{ end }}
             {{ end }}
             {{ with .evalscript }}
                 {{ $params = merge $params (dict "evalscript" .) }}

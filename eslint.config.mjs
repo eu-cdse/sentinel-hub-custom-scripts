@@ -1,3 +1,5 @@
+import globals from "globals";
+
 // Correctness only, Prettier owns formatting. Rules are limited to genuine
 // breakage so a red run always means a real problem, see issue #1105.
 
@@ -65,13 +67,7 @@ export default [
         languageOptions: {
             ecmaVersion: "latest",
             sourceType: "module",
-            globals: {
-                console: "readonly",
-                document: "readonly",
-                navigator: "readonly",
-                window: "readonly",
-                fetch: "readonly",
-            },
+            globals: globals.browser,
         },
         rules: correctnessRules,
     },
@@ -82,13 +78,7 @@ export default [
         languageOptions: {
             ecmaVersion: "latest",
             sourceType: "commonjs",
-            globals: {
-                __dirname: "readonly",
-                console: "readonly",
-                module: "writable",
-                process: "readonly",
-                require: "readonly",
-            },
+            globals: globals.node,
         },
         rules: correctnessRules,
     },
