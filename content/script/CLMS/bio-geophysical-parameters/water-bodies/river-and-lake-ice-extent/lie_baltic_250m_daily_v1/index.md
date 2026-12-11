@@ -13,8 +13,8 @@ resolutions:
     - 250m
 examples:
     - zoom: 10
-      lat: 46.04357
-      lng: 14.53182
+      lat: 61.45907
+      lng: 23.77319
       datasetId: COPERNICUS_CLMS_LIE_BALTIC_250M_DAILY_V1
       additionalQueryParams:
           - - themeId

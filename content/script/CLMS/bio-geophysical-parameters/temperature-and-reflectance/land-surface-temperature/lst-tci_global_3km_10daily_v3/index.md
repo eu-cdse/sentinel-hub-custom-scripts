@@ -8,6 +8,7 @@ default:
     - default
 domains:
     - climate
+    - atmosphere
 data-sources:
     - CLMS
 resolutions:

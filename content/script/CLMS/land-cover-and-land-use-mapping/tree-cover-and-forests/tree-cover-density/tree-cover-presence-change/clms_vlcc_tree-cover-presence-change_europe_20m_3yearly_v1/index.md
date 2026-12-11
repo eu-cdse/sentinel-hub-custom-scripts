@@ -7,6 +7,7 @@ default:
     - default
 domains:
     - forest
+    - vegetation
 data-sources:
     - CLMS
 resolutions:

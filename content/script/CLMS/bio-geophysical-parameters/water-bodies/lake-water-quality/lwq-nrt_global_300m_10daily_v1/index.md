@@ -34,8 +34,8 @@ resolutions:
     - 300m
 examples:
     - zoom: 10
-      lat: 46.04357
-      lng: 14.53182
+      lat: 46.84938
+      lng: 17.73537
       datasetId: COPERNICUS_CLMS_LWQ_300M_10DAILY_NRT_V1
       additionalQueryParams:
           - - themeId

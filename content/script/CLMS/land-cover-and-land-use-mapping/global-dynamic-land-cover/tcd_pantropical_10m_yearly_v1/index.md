@@ -12,8 +12,8 @@ resolutions:
     - 10m
 examples:
     - zoom: 10
-      lat: 46.04357
-      lng: 14.53182
+      lat: 19.35456
+      lng: -99.13651
       datasetId: 8bd33a42-dce4-4554-9a1f-1bb248b4183d
       additionalQueryParams:
           - - themeId
