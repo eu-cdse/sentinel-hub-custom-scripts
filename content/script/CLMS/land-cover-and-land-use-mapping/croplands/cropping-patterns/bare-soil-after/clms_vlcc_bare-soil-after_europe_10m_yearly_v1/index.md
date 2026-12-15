@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Bare Soil After
+            - COPERNICUS_CLMS_VLCC_BARE-SOIL-AFTER_EUROPE_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_BARE-SOIL-AFTER_EUROPE_10M_YEARLY_V1
 ---

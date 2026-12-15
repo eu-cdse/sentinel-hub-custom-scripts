@@ -23,7 +23,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Grassland Mowing Dates
+            - COPERNICUS_CLMS_VLCC_GRASSLAND-MOWING-DATES_EUROPE_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_GRASSLAND-MOWING-DATES_EUROPE_10M_YEARLY_V1
 ---

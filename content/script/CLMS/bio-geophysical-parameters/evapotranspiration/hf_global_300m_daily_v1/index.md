@@ -21,7 +21,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Evapotranspiration
+            - COPERNICUS_CLMS_HF_GLOBAL_300M_DAILY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_HF_GLOBAL_300M_DAILY_V1
 ---

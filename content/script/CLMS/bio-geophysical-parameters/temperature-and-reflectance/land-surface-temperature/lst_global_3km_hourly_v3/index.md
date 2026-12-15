@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Land Surface Temperature
+            - COPERNICUS_CLMS_LST_GLOBAL_3KM_HOURLY_V3
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_LST_GLOBAL_3KM_HOURLY_V3
 ---

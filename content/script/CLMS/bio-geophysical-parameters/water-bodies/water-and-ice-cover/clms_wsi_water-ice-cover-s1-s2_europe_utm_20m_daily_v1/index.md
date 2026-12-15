@@ -21,7 +21,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Water and Ice Cover
+            - COPERNICUS_CLMS_WSI_WATER-ICE-COVER-S1-S2_EUROPE_UTM_20M_DAILY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_WSI_WATER-ICE-COVER-S1-S2_EUROPE_UTM_20M_DAILY_V1
 ---

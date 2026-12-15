@@ -28,7 +28,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Soil Water Index
+            - COPERNICUS_CLMS_SWI_12_5KM_DAILY_V4
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_SWI_12_5KM_DAILY_V4
 ---
@@ -36,6 +36,8 @@ examples:
 ## General description of the script
 
 Provides daily updates on the moisture conditions in different soil layers. The data are available over the globe at the spatial resolution of 0.1° and with the temporal extent from January 2007 to present.
+
+Each daily product covers the 24 hours from 12:00 UTC of the previous day to 12:00 UTC of the reference day (e.g. 2026-11-13 12:00 UTC – 2026-11-14 12:00 UTC is referenced by 2026-11-14 12:00 UTC).
 
 [Official documentation](https://land.copernicus.eu/en/products/soil-moisture/daily-soil-water-index-global-12-5km-v4)
 

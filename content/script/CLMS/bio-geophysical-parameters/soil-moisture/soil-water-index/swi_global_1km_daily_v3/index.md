@@ -22,14 +22,14 @@ examples:
     - zoom: 10
       lat: 46.04357
       lng: 14.53182
-      datasetId: COPERNICUS_CLMS_SWI_GLOBAL_1KM_DAILY_V3
+      datasetId: COPERNICUS_CLMS_SWI_1KM_DAILY_V3
       additionalQueryParams:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Soil Water Index
+            - COPERNICUS_CLMS_SWI_1KM_DAILY_V3
           - - clmsSelectedCollection
-            - COPERNICUS_CLMS_SWI_GLOBAL_1KM_DAILY_V3
+            - COPERNICUS_CLMS_SWI_1KM_DAILY_V3
 ---
 
 ## General description of the script

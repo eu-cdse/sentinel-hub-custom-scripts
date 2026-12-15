@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Grassland
+            - COPERNICUS_CLMS_VLCC_GRASSLAND_EUROPE_100M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_GRASSLAND_EUROPE_100M_YEARLY_V1
 ---

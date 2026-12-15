@@ -42,14 +42,14 @@ examples:
     - zoom: 10
       lat: 46.04357
       lng: 14.53182
-      datasetId: COPERNICUS_CLMS_LSP_GLOBAL_300M_YEARLY_V2
+      datasetId: COPERNICUS_CLMS_LSP_300M_YEARLY_V2
       additionalQueryParams:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Vegetation Phenology and Productivity Parameters
+            - COPERNICUS_CLMS_LSP_300M_YEARLY_V2
           - - clmsSelectedCollection
-            - COPERNICUS_CLMS_LSP_GLOBAL_300M_YEARLY_V2
+            - COPERNICUS_CLMS_LSP_300M_YEARLY_V2
 ---
 
 ## General description of the script

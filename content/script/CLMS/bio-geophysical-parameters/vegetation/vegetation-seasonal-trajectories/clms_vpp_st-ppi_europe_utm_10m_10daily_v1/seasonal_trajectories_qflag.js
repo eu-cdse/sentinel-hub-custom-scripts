@@ -41,7 +41,6 @@ function evaluatePixel(samples) {
 }
 
 const ColorBar = [
-    [0, [255, 255, 255]],
     [1, [166, 217, 106]],
     [2, [166, 217, 106]],
     [3, [26, 150, 65]],

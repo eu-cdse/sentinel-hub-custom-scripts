@@ -33,7 +33,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Global Dynamic Land Cover
+            - COPERNICUS_CLMS_LCC_100M_YEARLY_V3
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_LCC_100M_YEARLY_V3
 ---

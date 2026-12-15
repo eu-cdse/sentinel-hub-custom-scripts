@@ -21,7 +21,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Water and Ice Cover
+            - COPERNICUS_CLMS_WSI_WATER-ICE-COVER-S1_EUROPE_UTM_60M_DAILY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_WSI_WATER-ICE-COVER-S1_EUROPE_UTM_60M_DAILY_V1
 ---
@@ -35,6 +35,8 @@ It is generated in near real-time at European scale, with a spatial resolution o
 **Data availability**: from 2016 to the present.
 
 More information [here](https://land.copernicus.eu/en/products/water-bodies/water-and-ice-cover-raster-20-m-60-m-europe-daily).
+
+Each product is referenced by the date and time of the Sentinel-1 acquisition it is based on (e.g. an acquisition at 2026-06-05 04:31 UTC is referenced by 2026-06-05 04:31 UTC).
 
 [Official documentation](https://land.copernicus.eu/en/products/water-bodies/water-and-ice-cover-raster-20-m-60-m-europe-daily)
 

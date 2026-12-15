@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Forest Type
+            - COPERNICUS_CLMS_VLCC_FOREST-TYPE_EUROPE_10M_3YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_FOREST-TYPE_EUROPE_10M_3YEARLY_V1
 ---

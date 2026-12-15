@@ -23,7 +23,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Land Surface Temperature
+            - COPERNICUS_CLMS_LST_5KM_10DAILY_DAILY_CYCLE_V2
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_LST_5KM_10DAILY_DAILY_CYCLE_V2
 ---
@@ -31,6 +31,8 @@ examples:
 ## General description of the script
 
 Provides a statistical overview of the land surface temperature daily cycle for each 10-day compositing period and every geostationary sensor image pixel.
+
+Each product covers a 10-day period (days 1–10, 11–20 and 21 to the end of the month) and is referenced by the first day of that period (e.g. 2026-05-21 – 2026-05-31 is referenced by 2026-05-21).
 
 [Official documentation](https://land.copernicus.eu/en/products/temperature-and-reflectance/10-daily-land-surface-temperature-daily-cycle-global-v2-0-5km)
 

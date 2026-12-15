@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Cloud Mask
+            - COPERNICUS_CLMS_WSI_CLOUD-CLASSIFICATION_EUROPE_UTM_20M_DAILY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_WSI_CLOUD-CLASSIFICATION_EUROPE_UTM_20M_DAILY_V1
 ---

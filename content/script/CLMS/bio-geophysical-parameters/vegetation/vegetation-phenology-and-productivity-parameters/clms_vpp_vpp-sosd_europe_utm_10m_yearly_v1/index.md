@@ -21,7 +21,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Vegetation Phenology and Productivity Parameters
+            - COPERNICUS_CLMS_VPP_VPP-SOSD_EUROPE_UTM_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VPP_VPP-SOSD_EUROPE_UTM_10M_YEARLY_V1
 ---

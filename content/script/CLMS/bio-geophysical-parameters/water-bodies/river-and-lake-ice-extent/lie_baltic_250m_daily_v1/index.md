@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - River and Lake Ice Extent
+            - COPERNICUS_CLMS_LIE_BALTIC_250M_DAILY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_LIE_BALTIC_250M_DAILY_V1
 ---

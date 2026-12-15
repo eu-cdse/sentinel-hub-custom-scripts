@@ -19,7 +19,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Water Bodies
+            - COPERNICUS_CLMS_WB_1KM_10DAILY_V2
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_WB_1KM_10DAILY_V2
 ---
@@ -27,6 +27,8 @@ examples:
 ## General description of the script
 
 Detects the areas covered by inland water.
+
+Each product covers a 10-day period (days 1–10, 11–20 and 21 to the end of the month) and is referenced by the first day of that period (e.g. 2018-03-21 – 2018-03-31 is referenced by 2018-03-21).
 
 ## Layers
 

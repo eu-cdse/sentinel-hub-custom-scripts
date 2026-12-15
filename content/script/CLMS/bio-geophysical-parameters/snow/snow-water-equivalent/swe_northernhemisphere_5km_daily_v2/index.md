@@ -19,7 +19,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Snow Water Equivalent
+            - COPERNICUS_CLMS_SWE_5KM_DAILY_V2
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_SWE_5KM_DAILY_V2
 ---

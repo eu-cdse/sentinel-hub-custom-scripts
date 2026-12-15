@@ -21,7 +21,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Grassland Mowing Events
+            - COPERNICUS_CLMS_VLCC_GRASSLAND-MOWING-EVENTS_EUROPE_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_GRASSLAND-MOWING-EVENTS_EUROPE_10M_YEARLY_V1
 ---

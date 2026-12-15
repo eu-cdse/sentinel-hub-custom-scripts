@@ -21,7 +21,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Water Extent
+            - COPERNICUS_CLMS_WSI_HIGH-RESOLUTION-WATER-LAYER_EUROPE_LAEA_10M_3YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_WSI_HIGH-RESOLUTION-WATER-LAYER_EUROPE_LAEA_10M_3YEARLY_V1
 ---
@@ -35,6 +35,8 @@ The product is generated at the European scale with a spatial resolution of **10
 **Data availability**: HRWL is available for the reference years 2021 and 2024, covering the periods 01/09/2016–31/12/2021 and 01/01/2018–31/12/2024, respectively. The dataset can be downloaded in multiple projections and pixel spacings.
 
 More information [here](https://land.copernicus.eu/en/products/water-bodies/high-resolution-water-layer).
+
+Products are referenced by the start of the period they cover: the 2021 product (2016-09-01 – 2021-12-31) by 2016-09-01 and the 2024 product (2018-01-01 – 2024-12-31) by 2018-01-01.
 
 [Official documentation](https://land.copernicus.eu/en/products/water-bodies/high-resolution-water-layer)
 

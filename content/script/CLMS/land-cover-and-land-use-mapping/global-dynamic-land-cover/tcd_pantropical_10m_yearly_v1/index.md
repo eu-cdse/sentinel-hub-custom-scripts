@@ -19,7 +19,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Global Dynamic Land Cover
+            - 8bd33a42-dce4-4554-9a1f-1bb248b4183d
           - - clmsSelectedCollection
             - 8bd33a42-dce4-4554-9a1f-1bb248b4183d
 ---

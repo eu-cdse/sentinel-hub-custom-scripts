@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Crop Types
+            - COPERNICUS_CLMS_VLCC_CROP-TYPES_EUROPE_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_CROP-TYPES_EUROPE_10M_YEARLY_V1
 ---

@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Snow State
+            - COPERNICUS_CLMS_WSI_WET-DRY-SNOW_EUROPE_UTM_60M_DAILY_V2
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_WSI_WET-DRY-SNOW_EUROPE_UTM_60M_DAILY_V2
 ---
@@ -34,6 +34,8 @@ It is generated in near real-time at European scale, with a spatial resolution o
 **Data availability**: from 2016 to the present. No product is generated for a Sentinel-2 tile when cloud cover exceeds 90%.
 
 More information [here](https://land.copernicus.eu/en/products/snow/high-resolution-wet-dry-snow).
+
+Each product is referenced by the date and time of the Sentinel-1 acquisition it is based on (e.g. an acquisition at 2026-05-10 04:46 UTC is referenced by 2026-05-10 04:46 UTC).
 
 [Official documentation](https://land.copernicus.eu/en/products/snow/high-resolution-wet-dry-snow)
 

@@ -19,7 +19,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Water Bodies
+            - COPERNICUS_CLMS_WB_300M_MONTHLY_V2
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_WB_300M_MONTHLY_V2
 ---

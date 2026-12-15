@@ -19,7 +19,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Cropping Seasons Types
+            - COPERNICUS_CLMS_VLCC_CROPPING-SEASONS-TYPES_EUROPE_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_CROPPING-SEASONS-TYPES_EUROPE_10M_YEARLY_V1
 ---
@@ -28,11 +28,13 @@ examples:
 
 The High Resolution Layer Cropping Patterns - Cropping Seasons Types (CPCSY) raster product provides the number of different crop types grown in a 3-year period [0-3] (excluding cover crops).
 
-This dataset is provided annually starting in 2017 with 10 meter rasters (fully conformant with the EEA reference grid) in 100 x 100 km tiles covering the EEA38 countries.
+This dataset is provided annually, the first product covering 2017–2019, with 10 meter rasters (fully conformant with the EEA reference grid) in 100 x 100 km tiles covering the EEA38 countries.
 
 High Resolution Layer Croplands product is part of the European Union’s Copernicus Land Monitoring Service.
 
 This dataset includes data from the French Overseas Territories (DOMs)
+
+Each product covers 3 years and is referenced by 1 January of its last year (e.g. 2022–2024 is referenced by 2024-01-01). The first product is referenced by 2019-01-01.
 
 [Official documentation](https://land.copernicus.eu/en/products/high-resolution-layer-croplands)
 

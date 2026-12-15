@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Dominant Leaf Type Change
+            - COPERNICUS_CLMS_VLCC_DOMINANT-LEAF-TYPE-CHANGE_EUROPE_20M_3YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_DOMINANT-LEAF-TYPE-CHANGE_EUROPE_20M_3YEARLY_V1
 ---
@@ -29,7 +29,7 @@ examples:
 
 The High Resolution Layer Dominant Leaf Type Change (DLTC) raster provides information on the change between two reference years, and consists of 5 thematic classes (new broadleaved cover / new coniferous cover / loss of broadleaved cover / loss of coniferous cover / unchanged areas with tree cover).
 
-This collection currently includes two comparison periods: 2018–2021 and 2021–2024. Each product's date reflects only the end year of its comparison period — refer to the tile/product name for the full year range it covers.
+This collection currently includes two comparison periods: 2018–2021 and 2021–2024. Each product is referenced by 1 January of the last year of its comparison period (e.g. the 2021–2024 product is referenced by 2024-01-01). Refer to the tile/product name for the full year range it covers.
 
 This dataset is provided in 20 meter rasters (fully conformant with the EEA reference grid) in 100 x 100 km tiles covering the EEA38 countries.
 

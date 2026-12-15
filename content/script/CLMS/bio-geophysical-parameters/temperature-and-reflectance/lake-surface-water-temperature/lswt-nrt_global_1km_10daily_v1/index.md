@@ -19,7 +19,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Lake Surface Water Temperature
+            - COPERNICUS_CLMS_LSWT_NRT_GLOBAL_1KM_10DAILY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_LSWT_NRT_GLOBAL_1KM_10DAILY_V1
 ---
@@ -27,6 +27,8 @@ examples:
 ## General description of the script
 
 Provides the temperature of the water at the lake surface. The near real time observations (every 10 days) are available at global scale at spatial resolution of ~1 km and with the temporal extent from 2016 to present.
+
+Each product covers a 10-day period (days 1–10, 11–20 and 21 to the end of the month) and is referenced by the first day of that period (e.g. 2026-11-01 – 2026-11-10 is referenced by 2026-11-01).
 
 [Official documentation](https://land.copernicus.eu/en/products/temperature-and-reflectance/lake-surface-water-temperature-near-real-time-v1-0-1km)
 

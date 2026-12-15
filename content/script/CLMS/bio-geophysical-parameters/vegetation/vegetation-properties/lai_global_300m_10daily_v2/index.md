@@ -23,7 +23,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Vegetation Properties
+            - COPERNICUS_CLMS_LAI_GLOBAL_300M_10DAILY_V2_RT0
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_LAI_GLOBAL_300M_10DAILY_V2_RT0
 ---
@@ -31,6 +31,8 @@ examples:
 ## General description of the script
 
 Provides information about Leaf Area Index, defined as half the total area of green elements of the canopy per unit horizontal ground area. Every 10-days estimates are available at global scale in the spatial resolution of ~300 m from January 2014 to the present.
+
+Each product covers a 10-day period (days 1–10, 11–20 and 21 to the end of the month) and is referenced by the last day of that period (e.g. 2026-11-01 – 2026-11-10 is referenced by 2026-11-10).
 
 [Official documentation](https://land.copernicus.eu/en/products/vegetation/leaf-area-index-v2-0-300m)
 

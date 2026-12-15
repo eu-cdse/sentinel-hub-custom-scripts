@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Snow State
+            - COPERNICUS_CLMS_WSI_SAR-WET-SNOW_EUROPE_UTM_60M_DAILY_V2
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_WSI_SAR-WET-SNOW_EUROPE_UTM_60M_DAILY_V2
 ---
@@ -34,6 +34,8 @@ It is generated in near real-time for selected high mountain areas at European s
 **Data availability**: from 2016 to the present.
 
 More information [here](https://land.copernicus.eu/en/products/snow/high-resolution-sar-wet-snow).
+
+Each product is referenced by the date and time of the Sentinel-1 acquisition it is based on (e.g. an acquisition at 2026-05-12 07:42 UTC is referenced by 2026-05-12 07:42 UTC).
 
 [Official documentation](https://land.copernicus.eu/en/products/snow/high-resolution-sar-wet-snow)
 

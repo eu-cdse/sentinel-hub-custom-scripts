@@ -21,7 +21,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Dominant Leaf Type
+            - COPERNICUS_CLMS_VLCC_DOMINANT-LEAF-TYPE_EUROPE_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_DOMINANT-LEAF-TYPE_EUROPE_10M_YEARLY_V1
 ---

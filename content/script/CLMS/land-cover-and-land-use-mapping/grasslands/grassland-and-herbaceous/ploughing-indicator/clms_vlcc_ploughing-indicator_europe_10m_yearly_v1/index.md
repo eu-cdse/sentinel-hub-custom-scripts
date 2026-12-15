@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Ploughing Indicator
+            - COPERNICUS_CLMS_VLCC_PLOUGHING-INDICATOR_EUROPE_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_PLOUGHING-INDICATOR_EUROPE_10M_YEARLY_V1
 ---

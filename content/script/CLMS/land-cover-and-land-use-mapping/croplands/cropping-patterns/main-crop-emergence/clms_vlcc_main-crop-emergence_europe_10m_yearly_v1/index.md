@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Main Crop Emergence
+            - COPERNICUS_CLMS_VLCC_MAIN-CROP-EMERGENCE_EUROPE_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_MAIN-CROP-EMERGENCE_EUROPE_10M_YEARLY_V1
 ---

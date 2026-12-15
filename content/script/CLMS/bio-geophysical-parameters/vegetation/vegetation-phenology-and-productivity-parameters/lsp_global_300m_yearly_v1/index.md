@@ -45,7 +45,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Vegetation Phenology and Productivity Parameters
+            - COPERNICUS_CLMS_LSP_300M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_LSP_300M_YEARLY_V1
 ---

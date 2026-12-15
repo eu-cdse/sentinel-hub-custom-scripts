@@ -21,7 +21,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Vegetation Indices
+            - COPERNICUS_CLMS_VEGETATION_INDICES_NDVI_GLOBAL
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VEGETATION_INDICES_NDVI_GLOBAL
 ---
@@ -29,6 +29,8 @@ examples:
 ## General description of the script
 
 Provides the Normalized Difference Vegetation Index, a spectral index quantifying the amount and vigour of vegetation. Every 10-days, estimates are available at global scale, at a spatial resolution of ~1km from January 1999 to June 2020.
+
+Each product covers a 10-day period (days 1–10, 11–20 and 21 to the end of the month) and is referenced by the first day of that period (e.g. 2020-06-21 – 2020-06-30 is referenced by 2020-06-21).
 
 [Official documentation](https://land.copernicus.eu/en/products/vegetation/normalised-difference-vegetation-index-v3-0-1km)
 

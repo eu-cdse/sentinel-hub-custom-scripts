@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - River and Lake Ice Extent
+            - COPERNICUS_CLMS_LIE_500M_DAILY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_LIE_500M_DAILY_V1
 ---
@@ -28,6 +28,8 @@ examples:
 ## General description of the script
 
 Classifies, in pixels, inland/freshwater bodies
+
+Each daily product combines the acquisitions of one day and is referenced by 00:00 UTC of that day (e.g. acquisitions from 2026-03-31 00:19 UTC to 2026-03-31 22:30 UTC are referenced by 2026-03-31 00:00 UTC).
 
 [Official documentation](https://land.copernicus.eu/en/products/water-bodies/lake-ice-extent-northern-hemisphere-500m)
 

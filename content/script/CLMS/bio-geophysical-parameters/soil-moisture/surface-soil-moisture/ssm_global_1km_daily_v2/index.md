@@ -15,14 +15,14 @@ examples:
     - zoom: 10
       lat: 46.04357
       lng: 14.53182
-      datasetId: COPERNICUS_CLMS_SSM_GLOBAL_1KM_DAILY_V2
+      datasetId: COPERNICUS_CLMS_SSM_1KM_DAILY_V2
       additionalQueryParams:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Surface Soil Moisture
+            - COPERNICUS_CLMS_SSM_1KM_DAILY_V2
           - - clmsSelectedCollection
-            - COPERNICUS_CLMS_SSM_GLOBAL_1KM_DAILY_V2
+            - COPERNICUS_CLMS_SSM_1KM_DAILY_V2
 ---
 
 ## General description of the script

@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Surface Soil Moisture
+            - COPERNICUS_CLMS_SSM_1KM_DAILY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_SSM_1KM_DAILY_V1
 ---

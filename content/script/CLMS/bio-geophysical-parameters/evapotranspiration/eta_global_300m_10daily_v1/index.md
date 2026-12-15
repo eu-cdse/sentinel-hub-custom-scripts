@@ -32,7 +32,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Evapotranspiration
+            - COPERNICUS_CLMS_ETA_GLOBAL_300M_10DAILY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_ETA_GLOBAL_300M_10DAILY_V1
 ---
@@ -40,6 +40,8 @@ examples:
 ## General description of the script
 
 The Evapotranspiration product group provides global actual evapotranspiration (ETA) estimates at 300 m spatial resolution with a frequency of 10-daily for ET, E and T and at a daily frequency for H and LE, combining outputs from two modelling frameworks and an Ensemble model.
+
+Each product covers a 10-day period (days 1–10, 11–20 and 21 to the end of the month) and is referenced by the first day of that period (e.g. 2026-11-01 – 2026-11-10 is referenced by 2026-11-01).
 
 [Official documentation](https://land.copernicus.eu/en/products/evapotranspiration/evapotranspiration-2025-present-raster-300m-global-10-daily-version-1)
 

@@ -19,7 +19,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Cropping Seasons
+            - COPERNICUS_CLMS_VLCC_CROPPING-SEASONS_EUROPE_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_CROPPING-SEASONS_EUROPE_10M_YEARLY_V1
 ---

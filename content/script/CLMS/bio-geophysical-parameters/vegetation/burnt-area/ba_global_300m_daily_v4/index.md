@@ -23,7 +23,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Burnt Area
+            - COPERNICUS_CLMS_BURNT_AREA_DAILY_V4
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_BURNT_AREA_DAILY_V4
 ---

@@ -35,7 +35,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Lake Water Quality
+            - COPERNICUS_CLMS_LWQ_300M_10DAILY_REPROC_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_LWQ_300M_10DAILY_REPROC_V1
 ---
@@ -43,6 +43,8 @@ examples:
 ## General description of the script
 
 Provides semi-continuous observations for a large number of medium and large-sized lakes
+
+Each product covers a 10-day period (days 1–10, 11–20 and 21 to the end of the month) and is referenced by the first day of that period (e.g. 2012-04-01 – 2012-04-10 is referenced by 2012-04-01).
 
 [Official documentation](https://land.copernicus.eu/en/products/water-bodies/lake-water-quality-offline-v1-0-300m)
 

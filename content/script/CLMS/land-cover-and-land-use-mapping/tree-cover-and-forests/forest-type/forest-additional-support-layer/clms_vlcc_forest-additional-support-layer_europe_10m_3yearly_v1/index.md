@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Forest Additional Support Layer
+            - COPERNICUS_CLMS_VLCC_FOREST-ADDITIONAL-SUPPORT-LAYER_EUROPE_10M_3YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_FOREST-ADDITIONAL-SUPPORT-LAYER_EUROPE_10M_3YEARLY_V1
 ---

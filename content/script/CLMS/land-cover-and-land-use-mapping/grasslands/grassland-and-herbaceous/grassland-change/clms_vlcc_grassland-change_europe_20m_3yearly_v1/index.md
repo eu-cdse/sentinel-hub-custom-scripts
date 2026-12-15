@@ -21,7 +21,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Grassland Change
+            - COPERNICUS_CLMS_VLCC_GRASSLAND-CHANGE_EUROPE_20M_3YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_GRASSLAND-CHANGE_EUROPE_20M_3YEARLY_V1
 ---
@@ -30,7 +30,7 @@ examples:
 
 The High Resolution Layer Grassland Change (GRAC) raster product at 20m resolution provides information on changes in grassland vegetation cover between two reference years. The thematic classes indicate all non-grassland areas, grassland gain and grassland loss, unchanged grassland in both years and unverified grassland gain and loss areas.
 
-This collection currently includes two comparison periods: 2018–2021 and 2021–2024. Each product's date reflects only the end year of its comparison period — refer to the tile/product name for the full year range it covers.
+This collection currently includes two comparison periods: 2018–2021 and 2021–2024. Each product is referenced by 1 January of the last year of its comparison period (e.g. the 2021–2024 product is referenced by 2024-01-01). Refer to the tile/product name for the full year range it covers.
 
 This dataset is provided in 20 meter rasters (fully conformant with the EEA reference grid) in 100 x 100 km tiles covering the EEA38 countries.
 

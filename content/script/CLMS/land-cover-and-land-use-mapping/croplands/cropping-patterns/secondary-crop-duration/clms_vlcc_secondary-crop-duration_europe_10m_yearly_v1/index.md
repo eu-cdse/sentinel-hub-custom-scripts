@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Secondary Crop Duration
+            - COPERNICUS_CLMS_VLCC_SECONDARY-CROP-DURATION_EUROPE_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_SECONDARY-CROP-DURATION_EUROPE_10M_YEARLY_V1
 ---

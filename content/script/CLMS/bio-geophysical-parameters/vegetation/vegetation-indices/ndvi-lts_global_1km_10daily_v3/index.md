@@ -22,7 +22,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Vegetation Indices
+            - COPERNICUS_CLMS_NDVI_1KM_STATS_V3
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_NDVI_1KM_STATS_V3
 ---
@@ -30,6 +30,8 @@ examples:
 ## General description of the script
 
 Provides the Long-Term Statistics of the Normalized Difference Vegetation Index. Every 10-days, minimum, median, maximum and mean are available at global scale, at a spatial resolution of ~1km over the 21-years period 1999-2019.
+
+Each product holds the 1999–2019 statistics for one 10-day period of the year and is referenced by the first day of that period in 1999. To find the statistics for a given period, search its first day in 1999 (e.g. the statistics for 21 December onwards are referenced by 1999-12-21).
 
 [Official documentation](https://land.copernicus.eu/en/products/vegetation/normalised-difference-vegetation-long-term-statistics-v3-0-1km)
 

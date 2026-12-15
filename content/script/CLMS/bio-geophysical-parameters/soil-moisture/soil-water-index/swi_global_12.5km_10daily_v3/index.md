@@ -27,7 +27,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Soil Water Index
+            - COPERNICUS_CLMS_SWI_12_5KM_10DAILY
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_SWI_12_5KM_10DAILY
 ---
@@ -35,6 +35,8 @@ examples:
 ## General description of the script
 
 Averages the daily Soil Water Index product over 10 days. The data are produced every 10 days over the globe at the spatial resolution of 0.1° and with the temporal extent from 2007 January 1st to 2025 July 1st.
+
+Each product averages the daily values of a 10-day period and is referenced by a timestamp 1 day after the start of that period (e.g. 2025-06-30 12:00 UTC – 2025-07-10 12:00 UTC is referenced by 2025-07-01 12:00 UTC).
 
 [Official documentation](https://land.copernicus.eu/en/products/soil-moisture/10-daily-soil-water-index-global-v3-0-12-5-km)
 

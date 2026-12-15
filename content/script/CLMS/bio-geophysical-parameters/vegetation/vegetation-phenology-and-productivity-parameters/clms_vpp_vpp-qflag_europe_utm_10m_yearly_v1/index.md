@@ -21,7 +21,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Vegetation Phenology and Productivity Parameters
+            - COPERNICUS_CLMS_VPP_VPP-QFLAG_EUROPE_UTM_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VPP_VPP-QFLAG_EUROPE_UTM_10M_YEARLY_V1
 ---
@@ -30,7 +30,7 @@ examples:
 
 The Quality Flag (QFLAG), one of the Vegetation Phenology and Productivity (VPP) parameters, is a product of the pan-European High Resolution Vegetation Phenology and Productivity (HR-VPP) component of the Copernicus Land Monitoring Service (CLMS).
 
-The Plant Phenology Index (PPI) is a physically based vegetation index, developed for improving the monitoring of the vegetation growth cycle. The PPI index values, with 5-day satellite revisit cycle, are first used in a function fitting to derive the PPI Seasonal Trajectories, which is a filtered time series with regular 10-day time step. From these Seasonal Trajectories, a suite of 13 Vegetation Phenology and Productivity (VPP) parameters are then computed and provided, for up to two seasons each year. The Seasonal Productivity is one of the 13 parameters.
+The Plant Phenology Index (PPI) is a physically based vegetation index, developed for improving the monitoring of the vegetation growth cycle. The PPI index values, with 5-day satellite revisit cycle, are first used in a function fitting to derive the PPI Seasonal Trajectories, which is a filtered time series with regular 10-day time step. From these Seasonal Trajectories, a suite of 13 Vegetation Phenology and Productivity (VPP) parameters are then computed and provided, for up to two seasons each year.
 
 The Quality Flag (QFLAG) is a quality indicator for the above set of 13 Vegetation Phenology and Productivity (VPP) parameters and provides a confidence level, that is described in table 4 of the same manual.
 

@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Fallow Land Presence
+            - COPERNICUS_CLMS_VLCC_FALLOW-LAND-PRESENCE_EUROPE_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_FALLOW-LAND-PRESENCE_EUROPE_10M_YEARLY_V1
 ---

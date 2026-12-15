@@ -19,7 +19,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - CLCplus LULUCF Instance
+            - COPERNICUS_CLMS_CLCPLUS_LULUCF-INSTANCE_EUROPE_100M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_CLCPLUS_LULUCF-INSTANCE_EUROPE_100M_YEARLY_V1
 ---

@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Vegetation Seasonal Trajectories
+            - COPERNICUS_CLMS_VPP_ST-PPI_EUROPE_UTM_10M_10DAILY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VPP_ST-PPI_EUROPE_UTM_10M_10DAILY_V1
 ---

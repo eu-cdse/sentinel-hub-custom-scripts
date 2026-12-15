@@ -19,7 +19,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Secondary Crop Types
+            - COPERNICUS_CLMS_VLCC_SECONDARY-CROP-TYPES_EUROPE_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_SECONDARY-CROP-TYPES_EUROPE_10M_YEARLY_V1
 ---

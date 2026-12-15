@@ -14,14 +14,14 @@ examples:
     - zoom: 10
       lat: 46.04357
       lng: 14.53182
-      datasetId: COPERNICUS_CLMS_CLMS_UA_BUILDING-HEIGHT_EUROPE_10M_3YEARLY_V1_2021
+      datasetId: COPERNICUS_CLMS_UA_BUILDING-HEIGHT_EUROPE_10M_3YEARLY_V1_2021
       additionalQueryParams:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Building Height
+            - COPERNICUS_CLMS_UA_BUILDING-HEIGHT_EUROPE_10M_3YEARLY_V1_2021
           - - clmsSelectedCollection
-            - COPERNICUS_CLMS_CLMS_UA_BUILDING-HEIGHT_EUROPE_10M_3YEARLY_V1_2021
+            - COPERNICUS_CLMS_UA_BUILDING-HEIGHT_EUROPE_10M_3YEARLY_V1_2021
 ---
 
 ## General description of the script

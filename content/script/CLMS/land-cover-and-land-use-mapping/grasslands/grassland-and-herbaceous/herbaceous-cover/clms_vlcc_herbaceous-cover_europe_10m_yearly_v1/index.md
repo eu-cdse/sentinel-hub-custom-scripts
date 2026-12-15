@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Herbaceous Cover
+            - COPERNICUS_CLMS_VLCC_HERBACEOUS-COVER_EUROPE_10M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_HERBACEOUS-COVER_EUROPE_10M_YEARLY_V1
 ---

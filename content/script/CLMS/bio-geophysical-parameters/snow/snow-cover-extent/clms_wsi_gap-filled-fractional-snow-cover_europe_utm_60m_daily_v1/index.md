@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Snow Cover Extent
+            - COPERNICUS_CLMS_WSI_GAP-FILLED-FRACTIONAL-SNOW-COVER_EUROPE_UTM_60M_DAILY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_WSI_GAP-FILLED-FRACTIONAL-SNOW-COVER_EUROPE_UTM_60M_DAILY_V1
 ---

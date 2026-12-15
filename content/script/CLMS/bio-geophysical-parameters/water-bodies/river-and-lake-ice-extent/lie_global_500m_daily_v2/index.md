@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - River and Lake Ice Extent
+            - COPERNICUS_CLMS_LIE_500M_DAILY_V2
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_LIE_500M_DAILY_V2
 ---
@@ -28,6 +28,8 @@ examples:
 ## General description of the script
 
 On a daily basis classifies pixels in Global freshwater bodies into 1) Snow-covered ice, 2) Partially snow-covered or snow-free ice, 3) Open water, and 4) Cloud. The data is updated in near-real time with the spatial resolution of 500 m and with a temporal extent from July 2025 to present
+
+Each daily product combines the acquisitions of one day and is referenced by 00:00 UTC of that day (e.g. acquisitions from 2026-11-15 00:09 UTC to 2026-11-15 23:57 UTC are referenced by 2026-11-15 00:00 UTC).
 
 [Official documentation](https://land.copernicus.eu/en/products/water-bodies/lake-ice-extent-global-500m_v2)
 

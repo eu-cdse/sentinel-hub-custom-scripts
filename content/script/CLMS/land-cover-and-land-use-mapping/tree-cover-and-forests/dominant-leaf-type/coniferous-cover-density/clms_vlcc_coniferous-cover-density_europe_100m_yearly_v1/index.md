@@ -20,7 +20,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Coniferous Cover Density
+            - COPERNICUS_CLMS_VLCC_CONIFEROUS-COVER-DENSITY_EUROPE_100M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_VLCC_CONIFEROUS-COVER-DENSITY_EUROPE_100M_YEARLY_V1
 ---

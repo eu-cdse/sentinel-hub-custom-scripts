@@ -26,7 +26,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Snow Cover Extent
+            - COPERNICUS_CLMS_WSI_SNOW-PHENOLOGY-S1-S2_EUROPE_UTM_60M_YEARLY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_WSI_SNOW-PHENOLOGY-S1-S2_EUROPE_UTM_60M_YEARLY_V1
 ---
@@ -40,6 +40,8 @@ The product is generated at the European scale with a spatial resolution of **60
 **Data availability**: from 2016 to the present. The data can be downloaded in multiple projections and pixel spacings.
 
 More information [here](https://land.copernicus.eu/en/products/snow/high-resolution-snow-phenology).
+
+Each product covers one hydrological year (1 September – 31 August) and is referenced by its first day (e.g. the 2025/2026 product, 2025-09-01 – 2026-08-31, is referenced by 2025-09-01).
 
 [Official documentation](https://land.copernicus.eu/en/products/snow/high-resolution-snow-phenology)
 

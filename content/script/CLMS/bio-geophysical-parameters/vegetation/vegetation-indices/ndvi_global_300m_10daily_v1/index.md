@@ -19,7 +19,7 @@ examples:
           - - themeId
             - DEFAULT-THEME
           - - clmsSelectedPath
-            - Vegetation Indices
+            - COPERNICUS_CLMS_NDVI_300M_10DAILY_V1
           - - clmsSelectedCollection
             - COPERNICUS_CLMS_NDVI_300M_10DAILY_V1
 ---
@@ -27,6 +27,8 @@ examples:
 ## General description of the script
 
 NDVI is an indicator of the greenness of the biomass.
+
+Each product covers a 10-day period (days 1–10, 11–20 and 21 to the end of the month) and is referenced by the first day of that period (e.g. 2021-01-01 – 2021-01-10 is referenced by 2021-01-01).
 
 [Official documentation](https://land.copernicus.eu/en/products/vegetation/normalized-difference-vegetation-index-300m-v1.0)
 
