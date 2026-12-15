@@ -135,10 +135,70 @@ const addTabClickEventHandler = () => {
             const tabId = buttonId + "-content";
             buttons.forEach((btn) => btn.classList.remove("selected"));
             button.classList.add("selected");
+            button.scrollIntoView({
+                behavior: "smooth",
+                block: "nearest",
+                inline: "nearest",
+            });
             tabs.forEach((tab) => tab.classList.remove("selected"));
             document.getElementById(tabId).classList.add("selected");
         }),
     );
+};
+
+// Tolerance in px for fractional-pixel rounding in scroll measurements
+const SCROLL_EDGE_TOLERANCE = 2;
+// Fraction of the visible tab strip width scrolled per arrow click
+const SCROLL_STEP_RATIO = 0.8;
+
+const addTabScrollButtons = () => {
+    document.querySelectorAll(".tab-buttons-container").forEach((container) => {
+        const leftBtn = container.querySelector(".scroll-btn.left");
+        const rightBtn = container.querySelector(".scroll-btn.right");
+        const tabList = container.querySelector(".tab-buttons");
+        if (!leftBtn || !rightBtn || !tabList) {
+            return;
+        }
+
+        const updateScrollButtons = () => {
+            // Compare against the container rather than the tab list, so the
+            // result doesn't depend on whether the arrows are currently shown
+            const hasOverflow =
+                tabList.scrollWidth >
+                container.clientWidth + SCROLL_EDGE_TOLERANCE;
+            leftBtn.classList.toggle("hidden", !hasOverflow);
+            rightBtn.classList.toggle("hidden", !hasOverflow);
+            if (!hasOverflow) {
+                return;
+            }
+
+            const { scrollLeft, clientWidth, scrollWidth } = tabList;
+            leftBtn.disabled = scrollLeft <= SCROLL_EDGE_TOLERANCE;
+            rightBtn.disabled =
+                Math.ceil(scrollLeft + clientWidth) >=
+                scrollWidth - SCROLL_EDGE_TOLERANCE;
+        };
+
+        const scrollTabs = (direction) =>
+            tabList.scrollBy({
+                left: direction * tabList.clientWidth * SCROLL_STEP_RATIO,
+                behavior: "smooth",
+            });
+
+        leftBtn.addEventListener("click", () => scrollTabs(-1));
+        rightBtn.addEventListener("click", () => scrollTabs(1));
+        tabList.addEventListener("scroll", updateScrollButtons);
+
+        // Observing the container catches layout/window size changes; observing
+        // the tabs catches content width changes such as late web-font loads
+        const resizeObserver = new ResizeObserver(updateScrollButtons);
+        resizeObserver.observe(container);
+        tabList
+            .querySelectorAll(".tab-button")
+            .forEach((tab) => resizeObserver.observe(tab));
+
+        updateScrollButtons();
+    });
 };
 
 const addFiltering = () => {
@@ -189,6 +249,7 @@ const main = () => {
     loadIndex();
     addCopyEventHandlers();
     addTabClickEventHandler();
+    addTabScrollButtons();
     addFiltering();
 };
 
