@@ -46,7 +46,7 @@ const cloud_palette = {
 
 function evaluatePixel(sample) {
     let kndvi = Math.tanh(
-        Math.pow((sample.B08 - sample.B04) / (sample.B08 + sample.B04), 2),
+        Math.pow((sample.B08 - sample.B04) / (sample.B08 + sample.B04), 2)
     );
     let imgVals = kndvi <= 0.6 ? visualizer.process(kndvi) : [0, 0.27, 0];
     let is_clouds = Object.keys(cloud_palette).includes(sample.SCL.toString());

@@ -44,7 +44,7 @@ function evaluatePixel(samples) {
 function preProcessScenes(collections) {
     // sort from most recent to least recent
     collections.scenes.orbits = collections.scenes.orbits.sort(
-        (s1, s2) => new Date(s2.dateFrom) - new Date(s1.dateFrom),
+        (s1, s2) => new Date(s2.dateFrom) - new Date(s1.dateFrom)
     );
 
     let scenes = collections.scenes.orbits;
@@ -54,7 +54,7 @@ function preProcessScenes(collections) {
 
     // timestamp of 10-day prior to latest acquisition
     let target = new Date(
-        new Date(latest.dateFrom).getTime() - 10 * 24 * 3600 * 1000,
+        new Date(latest.dateFrom).getTime() - 10 * 24 * 3600 * 1000
     );
 
     // find closet timestamp to the target
@@ -73,7 +73,7 @@ function preProcessScenes(collections) {
         function (orbit) {
             var orbitDateFrom = orbit.dateFrom;
             return [latest.dateFrom, closest.dateFrom].includes(orbitDateFrom);
-        },
+        }
     );
     return collections;
 }

@@ -87,7 +87,7 @@ function evaluatePixel(sample) {
         sample.B02,
         sample.B08,
         sample.B11,
-        sample.B12,
+        sample.B12
     );
 
     let FAIv = FAI(sample.B04, sample.B07, sample.B8A);

@@ -2,10 +2,10 @@
 title: Flood Mapping With Sentinel-1 Script
 evalscripts: ["script.js"]
 domains: ["flood", "disasters", "water"]
-types: ["regression"]
+types: ["composite", "classification"]
 resolutions: ["10m"]
 data-sources: ["Sentinel-1"]
-default: ["default"]
+default: ["custom"]
 ---
 
 ## Evaluate and visualize

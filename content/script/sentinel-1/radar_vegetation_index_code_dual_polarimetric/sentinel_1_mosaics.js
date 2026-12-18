@@ -7,7 +7,7 @@ IIT Bombay
 This code is based on:
 Nasirzadehdizaji, Rouhollah, et al. "Sensitivity Analysis of Multi-Temporal Sentinel-1 SAR Parameters to Crop Height and Canopy Coverage." Applied Sciences 9.4 (2019): 655.
 */
-/// adapted by András Zlinszky for Sentinel-1 quarterly mosaics
+/// adapted by András Zlinszky for Sentinel-1 mosaics
 
 function setup() {
     return {

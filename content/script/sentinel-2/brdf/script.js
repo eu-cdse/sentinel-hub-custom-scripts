@@ -54,7 +54,7 @@ function evaluatePixel(sample) {
 
             return bands.map(
                 (band) =>
-                    lum * calc_nbar(available[band], f_values[band], kernels),
+                    lum * calc_nbar(available[band], f_values[band], kernels)
             );
         }
     }

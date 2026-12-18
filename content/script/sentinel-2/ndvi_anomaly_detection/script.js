@@ -44,7 +44,7 @@ function preProcessScenes(collections) {
                 orbitDateFrom.getFullYear() >=
                     collections.to.getFullYear() - nbPastYears
             );
-        },
+        }
     );
     return collections;
 }
@@ -56,7 +56,7 @@ function calculateLoss(
     lowerTriggerPremium,
     higherTriggerPremium,
     minimumPayoutPremium,
-    defaultValue,
+    defaultValue
 ) {
     if (currentIndexAverage === null || pastIndexAverage === null)
         return defaultValue;
@@ -72,23 +72,23 @@ function calculateLoss(
     return Math.max(
         minimumPayoutPremium,
         (percentage - (lowerTriggerPremium - minimumPayoutPremium)) /
-            higherTriggerPremium,
+            higherTriggerPremium
     );
 }
 
 var calculateNdviAnomaly = function calculateNdviAnomaly(
     indexesAverages,
     pixelEvalMaxValue,
-    defaultValue,
+    defaultValue
 ) {
     if (indexesAverages.current === null || indexesAverages.past === null)
         return defaultValue;
     return Math.max(
         Math.min(
             indexesAverages.current - indexesAverages.past,
-            pixelEvalMaxValue,
+            pixelEvalMaxValue
         ),
-        0 - pixelEvalMaxValue,
+        0 - pixelEvalMaxValue
     );
 };
 
@@ -104,13 +104,13 @@ const evaluatePixel = function (samples, scenes) {
         samples,
         scenes,
         config2["default"],
-        calculateNDVI,
+        calculateNDVI
     );
     return valueInterpolate(
         calculateNdviAnomaly(
             indexesAverages,
             config2.ndviAnomaly.pixelEvalMaxValue,
-            config2["default"].defaultOutputValue,
+            config2["default"].defaultOutputValue
         ),
         [
             config2["default"].defaultOutputValue,
@@ -123,7 +123,7 @@ const evaluatePixel = function (samples, scenes) {
             [1, 0, 0],
             [1, 1, 1],
             [0, 1, 0],
-        ],
+        ]
     );
 };
 
@@ -137,7 +137,7 @@ var calculateIndexesForSamples = function calculateIndexesForSamples(
     samples,
     scenes,
     config,
-    processSampleMethod,
+    processSampleMethod
 ) {
     if (samples.length !== scenes.length)
         throw new Error("samples and scenes arrays do not have same length");
@@ -163,7 +163,7 @@ var calculateIndexesForSamples = function calculateIndexesForSamples(
 var calculatePastIndexesAverage = function calculatePastIndexesAverage(
     indexes,
     currentYear,
-    config,
+    config
 ) {
     var pastIndexes = {
         count: 0,
@@ -190,7 +190,7 @@ function calculateIndexAverages(samples, scenes, config, processSampleMethod) {
         samples,
         scenes,
         config,
-        processSampleMethod,
+        processSampleMethod
     );
     var currentYear = scenes[0].date.getFullYear();
     var currentYearIndex = indexes[currentYear];

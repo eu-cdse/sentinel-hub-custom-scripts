@@ -15,7 +15,7 @@ function evaluatePixel(sample) {
                     (sample.B04 * 2.5 - 0.338) * 2.5333 +
                     (sample.B11 * 2.5 - 0.5644) * 9.9256 +
                     (sample.B12 * 2.5 - 0.4216) * -13.6911) +
-                -0.4766,
+                -0.4766
         ),
         Math.abs(
             0.3275 *
@@ -25,7 +25,7 @@ function evaluatePixel(sample) {
                     (sample.B08 * 2.5 - 0.5972) * -0.209 +
                     (sample.B8A * 2.5 - 0.6648) * 5.163 +
                     (sample.B11 * 2.5 - 0.5651) * -7.2183) +
-                0.0463,
+                0.0463
         ),
         Math.abs(
             0.2361 *
@@ -33,7 +33,7 @@ function evaluatePixel(sample) {
                     (sample.B04 * 2.5 - 0.2321) * -6.0679 +
                     (sample.B08 * 2.5 - 0.4371) * -3.0608 +
                     (sample.B11 * 2.5 - 0.4146) * -4.442) +
-                0.2061,
+                0.2061
         ),
         sample.dataMask,
     ];

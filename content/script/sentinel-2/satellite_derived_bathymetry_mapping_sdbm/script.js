@@ -220,7 +220,7 @@ function evaluatePixel(p) {
         [
             [0, 0, 0],
             [1, 0, 1],
-        ],
+        ]
     );
     psdbCol[1] = psdbAvg * mp;
     // bath color: psdb || sdb(cs0 || 1 || 2)
@@ -235,7 +235,7 @@ function evaluatePixel(p) {
                   [
                       [0, 1, 1],
                       [0, 0, 0.7],
-                  ],
+                  ]
               )
             : colorBlend(
                   sdbAvg,
@@ -243,7 +243,7 @@ function evaluatePixel(p) {
                   [
                       [0, 0, 1],
                       [0, 0, 0],
-                  ],
+                  ]
               );
 
     // Calculate the dataMask using the new function

@@ -14,15 +14,15 @@ function evaluatePixelOrig(samples) {
     var viewZen_norm = normalize(
         Math.cos(sample.viewZenithMean * degToRad),
         0.918595400582046,
-        1,
+        1
     );
     var sunZen_norm = normalize(
         Math.cos(sample.sunZenithAngles * degToRad),
         0.342022871159208,
-        0.936206429175402,
+        0.936206429175402
     );
     var relAzim_norm = Math.cos(
-        (sample.sunAzimuthAngles - sample.viewAzimuthMean) * degToRad,
+        (sample.sunAzimuthAngles - sample.viewAzimuthMean) * degToRad
     );
 
     var n1 = neuron1(
@@ -36,7 +36,7 @@ function evaluatePixelOrig(samples) {
         b12_norm,
         viewZen_norm,
         sunZen_norm,
-        relAzim_norm,
+        relAzim_norm
     );
     var n2 = neuron2(
         b03_norm,
@@ -49,7 +49,7 @@ function evaluatePixelOrig(samples) {
         b12_norm,
         viewZen_norm,
         sunZen_norm,
-        relAzim_norm,
+        relAzim_norm
     );
     var n3 = neuron3(
         b03_norm,
@@ -62,7 +62,7 @@ function evaluatePixelOrig(samples) {
         b12_norm,
         viewZen_norm,
         sunZen_norm,
-        relAzim_norm,
+        relAzim_norm
     );
     var n4 = neuron4(
         b03_norm,
@@ -75,7 +75,7 @@ function evaluatePixelOrig(samples) {
         b12_norm,
         viewZen_norm,
         sunZen_norm,
-        relAzim_norm,
+        relAzim_norm
     );
     var n5 = neuron5(
         b03_norm,
@@ -88,7 +88,7 @@ function evaluatePixelOrig(samples) {
         b12_norm,
         viewZen_norm,
         sunZen_norm,
-        relAzim_norm,
+        relAzim_norm
     );
 
     var l2 = layer2(n1, n2, n3, n4, n5);
@@ -110,7 +110,7 @@ function neuron1(
     b12_norm,
     viewZen_norm,
     sunZen_norm,
-    relAzim_norm,
+    relAzim_norm
 ) {
     var sum =
         4.24229967015519 +
@@ -140,7 +140,7 @@ function neuron2(
     b12_norm,
     viewZen_norm,
     sunZen_norm,
-    relAzim_norm,
+    relAzim_norm
 ) {
     var sum =
         -0.259569088225796 -
@@ -170,7 +170,7 @@ function neuron3(
     b12_norm,
     viewZen_norm,
     sunZen_norm,
-    relAzim_norm,
+    relAzim_norm
 ) {
     var sum =
         +3.13039262733836 +
@@ -200,7 +200,7 @@ function neuron4(
     b12_norm,
     viewZen_norm,
     sunZen_norm,
-    relAzim_norm,
+    relAzim_norm
 ) {
     var sum =
         +0.77442357718162 +
@@ -230,7 +230,7 @@ function neuron5(
     b12_norm,
     viewZen_norm,
     sunZen_norm,
-    relAzim_norm,
+    relAzim_norm
 ) {
     var sum =
         +2.58427664853461 +
@@ -307,7 +307,7 @@ function evaluatePixel(sample, scene, metadata, customData, outputMetadata) {
         [scene],
         metadata,
         customData,
-        outputMetadata,
+        outputMetadata
     );
     return result[Object.keys(result)[0]];
 }

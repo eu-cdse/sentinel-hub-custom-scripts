@@ -139,7 +139,7 @@ class Colormap {
             return lab2rgb(this.color_anchors[this.color_anchors.length - 1]);
 
         return lab2rgb(
-            colorBlend(data_value, this.data_anchors, this.color_anchors),
+            colorBlend(data_value, this.data_anchors, this.color_anchors)
         );
     }
 }
@@ -164,7 +164,7 @@ class LinearColormap extends Colormap {
             let percent_interval = percent_between(
                 this.data_anchors[this.data_anchors.length - 1],
                 this.data_anchors[0],
-                this.data_anchors[i],
+                this.data_anchors[i]
             );
             this.color_anchors[i][0] = L0 + dL * percent_interval;
         }
@@ -201,7 +201,7 @@ class DivergentColormap extends Colormap {
             let left_percent_interval = percent_between(
                 this.data_anchors[Math.floor(len / 2)],
                 this.data_anchors[0],
-                this.data_anchors[i],
+                this.data_anchors[i]
             );
             // Invert right % since lightness trends the other way now
             let right_percent_interval =
@@ -209,7 +209,7 @@ class DivergentColormap extends Colormap {
                 percent_between(
                     this.data_anchors[len - 1],
                     this.data_anchors[Math.floor(len / 2)],
-                    this.data_anchors[len - 1 - i],
+                    this.data_anchors[len - 1 - i]
                 );
             this.color_anchors[i][0] = L0 + dL * left_percent_interval;
             this.color_anchors[len - 1 - i][0] =

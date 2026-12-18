@@ -62,7 +62,7 @@ function setup() {
 // Selection of dates
 function preProcessScenes(collections) {
     collections.scenes.orbits = collections.scenes.orbits.sort(
-        (s1, s2) => new Date(s1.dateFrom) - new Date(s2.dateFrom),
+        (s1, s2) => new Date(s1.dateFrom) - new Date(s2.dateFrom)
     );
     return collections;
 }
@@ -76,7 +76,7 @@ function mean(arr) {
 function std(arr, m = mean(arr)) {
     // Defines the standard deviation computation for the input array arr and optional input mean
     return Math.sqrt(
-        arr.map((x) => Math.pow(x - m, 2)).reduce((a, b) => a + b) / arr.length,
+        arr.map((x) => Math.pow(x - m, 2)).reduce((a, b) => a + b) / arr.length
     );
 }
 
@@ -91,7 +91,7 @@ function evaluatePixel(samples, scenes) {
     var Imax = 0;
     var delta_date = get_date_difference_in_days(
         scenes[scenes.length - 1].date,
-        scenes[0].date,
+        scenes[0].date
     ); // Selection of polarization
 
     ////////////////////////////////
@@ -135,7 +135,7 @@ function evaluatePixel(samples, scenes) {
     }
     var indexk = get_date_difference_in_days(
         scenes[imax_idx].date.getTime(),
-        scenes[0].date,
+        scenes[0].date
     );
     var Kmax = indexk / delta_date;
     var imax = clamp(0.8 * imax, 0, 1);

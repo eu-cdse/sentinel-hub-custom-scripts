@@ -52,7 +52,7 @@ function evaluatePixel(samples) {
                 [0, 0.3, 0],
                 [0, 0.2, 0],
                 [0, 0.1, 0],
-            ],
+            ]
         );
     } else {
         return [2.5 * samples.B08, 2.5 * samples.B06, 2.5 * samples.B04];

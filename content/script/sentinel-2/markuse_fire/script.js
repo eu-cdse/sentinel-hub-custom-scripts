@@ -95,7 +95,7 @@ function evaluatePixel(sample) {
             [0 / 255, 0 / 255, 0 / 255],
             [0 / 255, 100 / 255, 175 / 255],
             [150 / 255, 230 / 255, 255 / 255],
-        ],
+        ]
     );
     const classicFalse = [
         sample.B08 * brightness,

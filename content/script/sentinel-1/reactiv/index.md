@@ -4,7 +4,7 @@ evalscripts: ["script.js"]
 types: ["composite"]
 resolutions: ["10m"]
 data-sources: ["Sentinel-1"]
-default: ["default"]
+default: ["custom"]
 verifications: ["cites literature"]
 examples:
     - zoom: 13
@@ -56,6 +56,8 @@ Finally, to keep the usual SAR Image look, the value component ranging from dark
 
 This script was developed using the Sentinel Hub EO Browser and explored the potential of time series analysis using the timespan option of the platform. The script has an adaptive linear change detection range that is expressed in relative values, i.e. between 0 and 1 (0 being closer to the start of the temporal stack and 1 being closer to the end). This enables our algorithm to perform over different periods, of different sizes and to have somewhat comparable results. Additionally, it does not suffer from resolution issues as no spatial computation is performed: it is a fully temporal analysis algorithm and hence is not subject to any problem that may happen when processing spatial SAR information. Furthermore, the PolSAR aspect of the algorithm is not crucial to its functioning: it has been tested on single polarisation data as well by isolating VH and VV data channels for Sentinel-1 imagery. Additionally, it is able to adapt to many different situations and geographical context, as proven with the following pictures. However, it may suffer from noisiness in highly changing regions.
 
+The representative images below were made with a 32-month series (January 2018 to September 2020). The Copernicus Browser limits the time range to 6 months, so the example link opens a shorter series and its colours will differ from the images.
+
 ## Authors of the script
 
 Thomas Di Martino, Elise Colin-Koeniguer, Regis Guinvarc'h, Laetitia Thirion-Lefevre
@@ -77,7 +79,7 @@ When checking the Hue range, we notice that green is located around the first th
 
 3. Urban sprawl: Wuhan City
 
-Given recent events and the efforts deployed by the Chinese government to build emergency hospitals, the city of Wuhan displayed interesting results with regards to change detection tasks. Most recent buildings, plots with colors of the end of the Hue spectrum (i.e. shades of pink) are noticeable throughout this map. One particular example is the Huoshenshan Hospital located on the Zhiyinhu Boulevard. As displayed in the zoomed image, we notice violet (shaded dark-pink) which represents high activity spike in the last months of recording, which correlates with the cityís plans to build emergency hospitals. Other locations around the city have similar color spots that most probably also are constructions built in the context of COVID-19.
+Given recent events and the efforts deployed by the Chinese government to build emergency hospitals, the city of Wuhan displayed interesting results with regards to change detection tasks. Most recent buildings, plots with colors of the end of the Hue spectrum (i.e. shades of pink) are noticeable throughout this map. One particular example is the Huoshenshan Hospital located on the Zhiyinhu Boulevard. As displayed in the zoomed image, we notice violet (shaded dark-pink) which represents high activity spike in the last months of recording, which correlates with the city's plans to build emergency hospitals. Other locations around the city have similar color spots that most probably also are constructions built in the context of COVID-19.
 
 ![Urban sprawl: Wuhan City](fig/wuhan.png)
 
@@ -85,10 +87,14 @@ Given recent events and the efforts deployed by the Chinese government to build 
 
 ## Credits
 
-The REACTIV method was developed and presented in [1]. Additionally, a french paper has also been redacted: [2] which received the first price of the french CFPT congress. Finally, existing code implementing this method can be found in the following link with Python and GEE implementations.
+The REACTIV method was developed and presented in [1]. Additionally, a french paper has also been redacted: [2] which received the first prize of the french CFPT congress. Finally, existing code implementing this method can be found in the following link with Python and GEE implementations.
 
 ## References
 
 [1] Elise Colin Koeniguer, Alexandre Boulch, Pauline Trouve-Peloux and Fabrice Janez. Colored visualization of multitemporal data for change detection: issues and methods. EUSAR, 2018.
 
-[2] Elise Colin Koeniguer, Jean-Marie Nicolas, Beatrice Pinel-Puyssegur, J.-M. Lagrange and Fabrice Janez. Visualisation des changements sur s¥eries temporelles radar : m¥ethode REACTIV ¥evalu¥ee `a lí¥echelle mondiale sous Google Earth Engine. (French) RFPT, N. 217-218, 2018
+[2] Elise Colin Koeniguer, Jean-Marie Nicolas, Beatrice Pinel-Puyssegur, J.-M. Lagrange and Fabrice Janez. Visualisation des changements sur séries temporelles radar : méthode REACTIV évaluée à l'échelle mondiale sous Google Earth Engine. (French) RFPT, N. 217-218, 2018
+
+## Changelog
+
+- 2026-12-18: Noted that the Copernicus Browser shortens the example's 32-month range to 6 months. Fixed garbled characters in reference [2] and two typos.

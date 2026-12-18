@@ -39,7 +39,7 @@ const RED_GRADIENT = [
 const GREEN_VIZ = new ColorRampVisualizer(GREEN_GRADIENT, 0, 1);
 const RED_VIZ = new ColorRampVisualizer(RED_GRADIENT, 0, 1);
 
-const evaluatePixel = function (samples, scenes) {
+function evaluatePixel(samples, scenes) {
     let vv = samples.VV;
     let vh = samples.VH;
 
@@ -63,4 +63,4 @@ const evaluatePixel = function (samples, scenes) {
         let index = GAIN * v_len_inverse + v_angle_weighted;
         return RED_VIZ.process(index);
     }
-};
+}

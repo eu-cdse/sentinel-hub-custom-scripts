@@ -5,7 +5,7 @@
 var start_date = new Date("2019-01-01");
 var end_date = new Date("2020-01-01");
 var sampled_dates = sample_timestamps(start_date, end_date, 10, "day").map(
-    (d) => withoutTime(d),
+    (d) => withoutTime(d)
 );
 var nb_bands = sampled_dates.length;
 var sh_dates = [];
@@ -62,8 +62,8 @@ function lininterp(x_arr, xp_arr, fp_arr, no_data_value = NaN) {
                 fp_arr[interval],
                 xp_arr[interval + 1],
                 fp_arr[interval + 1],
-                no_data_value,
-            ),
+                no_data_value
+            )
         );
     }
     return [results, data_mask];
@@ -85,7 +85,7 @@ function increase(original_date, period, period_unit) {
     switch (period_unit) {
         case "millisecond":
             return new Date(
-                date.setMilliseconds(date.getMilliseconds() + period),
+                date.setMilliseconds(date.getMilliseconds() + period)
             );
         case "second":
             return new Date(date.setSeconds(date.getSeconds() + period));
@@ -233,37 +233,37 @@ function evaluatePixel(samples, scenes) {
         sampled_dates,
         valid_dates,
         valid_samples["B02"],
-        no_data_value,
+        no_data_value
     );
     var [b03_interpolated, dm] = lininterp(
         sampled_dates,
         valid_dates,
         valid_samples["B03"],
-        no_data_value,
+        no_data_value
     );
     var [b04_interpolated, dm] = lininterp(
         sampled_dates,
         valid_dates,
         valid_samples["B04"],
-        no_data_value,
+        no_data_value
     );
     var [b08_interpolated, dm] = lininterp(
         sampled_dates,
         valid_dates,
         valid_samples["B08"],
-        no_data_value,
+        no_data_value
     );
     var [b11_interpolated, dm] = lininterp(
         sampled_dates,
         valid_dates,
         valid_samples["B11"],
-        no_data_value,
+        no_data_value
     );
     var [b12_interpolated, dm] = lininterp(
         sampled_dates,
         valid_dates,
         valid_samples["B12"],
-        no_data_value,
+        no_data_value
     );
 
     // Return all arrays

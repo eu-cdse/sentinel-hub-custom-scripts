@@ -63,7 +63,7 @@ function evaluatePixel(samples) {
         194.325 *
             Math.pow(
                 (samples.B05 - samples.B04) / (samples.B05 + samples.B04),
-                2,
+                2
             );
     let viz0 = colorBlend(index0, scaleLimits, colorScale);
     // indexNumber = 1 | Chlorophyll a for high values > 5 mg / m3 (Soria-Perpinyà 2021)
@@ -73,7 +73,7 @@ function evaluatePixel(samples) {
     let index2 = Math.pow(
         10,
         -2.4792 * Math.log10(Math.max(samples.B03, samples.B02) / samples.B03) -
-            0.0389,
+            0.0389
     );
     let viz2 = colorBlend(index2, scaleLimits, colorScale);
     // indexNumber = 3 | Cyanobacteria (phycocyanin) cells/mL (Potes et al. 2018)

@@ -5,7 +5,7 @@ domains: ["agriculture"]
 types: ["regression"]
 resolutions: ["10m"]
 data-sources: ["Sentinel-1"]
-default: ["default"]
+default: ["custom"]
 verifications: ["cites literature"]
 examples:
     - zoom: 11
@@ -16,16 +16,17 @@ examples:
       toTime: "2019-10-31T23:59:59.999Z"
       additionalQueryParams:
           - [mosaickingOrder, "mostRecent"]
-          - [cloudCoverage, "20"]
 ---
 
 ## General description of the script
 
-Script estimates surface soil moisture using change detection algorithm (TU Wien Change Detection model). The algorithm relates the change in backscatter intensity to the change in moisture. This relative change in soil moisture converted to absolute soil moisture by attributing the lowest and highest backscatter values to 0% and 100 % soil moisture respectively for a given pixel. To avoid the effect of outliers in caculating sensitivity of back scatter intensity (max-min), extreme 10% range on both sides was trimmed. This script produces soil moisture ranges from 0 to 60% with colour representation of red being 0 and blue as 60%. White colour represents the masked out area. Permanent water bodies and urban areas are masked out using backscatter intensity thresholds to minimise the number of false pixels. This masking approach is robust since it utilises long time series data.
+Script estimates surface soil moisture using change detection algorithm (TU Wien Change Detection model). The algorithm relates the change in backscatter intensity to the change in moisture. This relative change in soil moisture converted to absolute soil moisture by attributing the lowest and highest backscatter values to 0% and 100 % soil moisture respectively for a given pixel. To avoid the effect of outliers in calculating sensitivity of back scatter intensity (max-min), extreme 10% range on both sides was trimmed. This script produces soil moisture ranges from 0 to 60% with colour representation of red being 0 and blue as 60%. White colour represents the masked out area. Permanent water bodies and urban areas are masked out using backscatter intensity thresholds to minimise the number of false pixels. This masking approach is robust since it utilises long time series data.
 
 ## Details of the script
 
 The script to estimate surface soil moisture using change detection approach can be applied globally. Since we are considering 3-year data in calculating the sensitivity of backscatter fluctuations, it is resistant to seasonal fluctuations. It is capable of masking urban and permanent water bodies to reduce false results. The script can produce reasonably good results in flat and moderate slope terrains. But in high slope regions, the incidence angle effect on backscatter intensity affect the results. Rough water surfaces result in false results, e.g. oceans, but not always. Few developing urban areas may also produce false results.
+
+The method needs about 3 years of data, but the Copernicus Browser limits the time range to 6 months, so results in the Browser are not comparable with the figures.
 
 For more details on the script see [supplementary material](supplementary_material.pdf).
 
@@ -43,17 +44,22 @@ Malinong, Australia
 Manitoba, Canada
 ![The script example 2](fig/Manitoba_Canada.jpg)
 
-Marrakech, Marocco
+Marrakech, Morocco
 ![The script example 3](fig/Marrakech_Morocco.jpg)
 
 Sevilla, Spain
-![The script example 3](fig/Sevilla_Spain.jpg)
+![The script example 4](fig/Sevilla_Spain.jpg)
 
 Vijayawada, India
-![The script example 3](fig/Vijayawada_India.jpg)
+![The script example 5](fig/Vijayawada_India.jpg)
 
 ## References
 
 [1] Wagner, W., Lemoine, G., Borgeaud, M. and Rott, H., 1999. A study of vegetation cover effects on ERS scatterometer data. IEEE Transactions on Geoscience and Remote Sensing, 37(2), pp.938-948.
 
 [2] B. Bauer-Marschallinger et al., "Toward Global Soil Moisture Monitoring With Sentinel-1: Harnessing Assets and Overcoming Obstacles," in IEEE Transactions on Geoscience and Remote Sensing, vol. 57, no. 1, pp. 520-539, Jan. 2019.
+
+## Changelog
+
+- 2026-08-17: The loop computing the minimum, maximum and mean backscatter now includes every scene in the time range; the original script left out the oldest one. This changes the output slightly.
+- 2026-12-18: Added a note that the method needs about 3 years of data, more than the Copernicus Browser's 6-month limit. Removed the cloud coverage setting from the example, as it has no effect on radar data. Fixed typos.

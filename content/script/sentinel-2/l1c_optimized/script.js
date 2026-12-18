@@ -20,7 +20,7 @@ function evaluatePixel(smp) {
     const rgbLin = satEnh(
         sAdj(smp.B04 - ray.r),
         sAdj(smp.B03 - ray.g),
-        sAdj(smp.B02 - ray.b),
+        sAdj(smp.B02 - ray.b)
     );
     return [sRGB(rgbLin[0]), sRGB(rgbLin[1]), sRGB(rgbLin[2]), smp.dataMask];
 }

@@ -130,7 +130,7 @@ function preProcessScenes(collections) {
                 new Date(orbit.dateFrom) < new Date(toD) &&
                 new Date(orbit.dateFrom) >= new Date(fromD)
             );
-        },
+        }
     );
 
     return collections;

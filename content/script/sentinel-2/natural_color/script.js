@@ -78,7 +78,7 @@ function XYZ_to_sRGBlin(xyz) {
             [-0.969, 1.876, 0.042],
             [0.056, -0.204, 1.057],
         ],
-        xyz,
+        xyz
     );
 }
 
@@ -122,6 +122,6 @@ function evaluatePixel(sample) {
         T,
         gain,
         gammaAdj,
-        gainL,
+        gainL
     ).concat(sample.dataMask);
 }

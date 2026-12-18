@@ -45,7 +45,7 @@ function evaluatePixel(sample) {
             zero_color, // divergent step at zero
             high_color,
             //overflow_color // uncomment to see overflows
-        ],
+        ]
     );
 
     return imgVals.concat(sample.dataMask);

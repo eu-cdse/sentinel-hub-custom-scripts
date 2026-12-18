@@ -142,12 +142,12 @@ function evaluatePixel(samples, scenes) {
                 2.8 * (2 / 3) * 10 * difference * samples[0].B04 +
                     0.1 * samples[0].B05,
                 stretchMin,
-                stretchMax,
+                stretchMax
             ),
             stretch(
                 2.8 * samples[0].B03 + 0.15 * samples[0].B08,
                 stretchMin,
-                stretchMax,
+                stretchMax
             ),
             stretch(2.8 * samples[0].B02, stretchMin, stretchMax),
         ];
@@ -158,12 +158,12 @@ function evaluatePixel(samples, scenes) {
             stretch(
                 2.8 * samples[0].B04 + 0.1 * samples[0].B05,
                 stretchMin,
-                stretchMax,
+                stretchMax
             ),
             stretch(
                 2.8 * samples[0].B03 + 0.15 * samples[0].B08,
                 stretchMin,
-                stretchMax,
+                stretchMax
             ),
             stretch(2.8 * samples[0].B02, stretchMin, stretchMax),
         ];
@@ -179,7 +179,7 @@ function preProcessScenes(collections) {
                 orbitDateFrom.getTime() >=
                 collections.to.getTime() - 14 * 31 * 24 * 3600 * 1000
             ); // 14 = 11 months + 3 months
-        },
+        }
     );
     return collections;
 }
