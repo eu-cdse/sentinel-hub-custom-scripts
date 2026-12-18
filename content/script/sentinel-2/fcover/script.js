@@ -44,15 +44,15 @@ function evaluatePixel(sample) {
     var viewZen_norm = normalize(
         Math.cos(sample.viewZenithMean * degToRad),
         0.918595400582,
-        0.999999999991,
+        0.999999999991
     );
     var sunZen_norm = normalize(
         Math.cos(sample.sunZenithAngles * degToRad),
         0.342022871159,
-        0.936206429175,
+        0.936206429175
     );
     var relAzim_norm = Math.cos(
-        (sample.sunAzimuthAngles - sample.viewAzimuthMean) * degToRad,
+        (sample.sunAzimuthAngles - sample.viewAzimuthMean) * degToRad
     );
 
     var n1 = neuron1(
@@ -66,7 +66,7 @@ function evaluatePixel(sample) {
         b12_norm,
         viewZen_norm,
         sunZen_norm,
-        relAzim_norm,
+        relAzim_norm
     );
     var n2 = neuron2(
         b03_norm,
@@ -79,7 +79,7 @@ function evaluatePixel(sample) {
         b12_norm,
         viewZen_norm,
         sunZen_norm,
-        relAzim_norm,
+        relAzim_norm
     );
     var n3 = neuron3(
         b03_norm,
@@ -92,7 +92,7 @@ function evaluatePixel(sample) {
         b12_norm,
         viewZen_norm,
         sunZen_norm,
-        relAzim_norm,
+        relAzim_norm
     );
     var n4 = neuron4(
         b03_norm,
@@ -105,7 +105,7 @@ function evaluatePixel(sample) {
         b12_norm,
         viewZen_norm,
         sunZen_norm,
-        relAzim_norm,
+        relAzim_norm
     );
     var n5 = neuron5(
         b03_norm,
@@ -118,7 +118,7 @@ function evaluatePixel(sample) {
         b12_norm,
         viewZen_norm,
         sunZen_norm,
-        relAzim_norm,
+        relAzim_norm
     );
 
     var l2 = layer2(n1, n2, n3, n4, n5);
@@ -139,7 +139,7 @@ function neuron1(
     b12_norm,
     viewZen_norm,
     sunZen_norm,
-    relAzim_norm,
+    relAzim_norm
 ) {
     var sum =
         -1.45261652206 -
@@ -169,7 +169,7 @@ function neuron2(
     b12_norm,
     viewZen_norm,
     sunZen_norm,
-    relAzim_norm,
+    relAzim_norm
 ) {
     var sum =
         -1.70417477557 -
@@ -199,7 +199,7 @@ function neuron3(
     b12_norm,
     viewZen_norm,
     sunZen_norm,
-    relAzim_norm,
+    relAzim_norm
 ) {
     var sum =
         +1.02168965849 -
@@ -229,7 +229,7 @@ function neuron4(
     b12_norm,
     viewZen_norm,
     sunZen_norm,
-    relAzim_norm,
+    relAzim_norm
 ) {
     var sum =
         -0.498002810205 -
@@ -259,7 +259,7 @@ function neuron5(
     b12_norm,
     viewZen_norm,
     sunZen_norm,
-    relAzim_norm,
+    relAzim_norm
 ) {
     var sum =
         -3.88922154789 +

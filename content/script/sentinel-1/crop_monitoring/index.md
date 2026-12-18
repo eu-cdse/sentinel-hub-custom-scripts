@@ -5,15 +5,14 @@ domains: ["agriculture", "vegetation"]
 types: ["composite"]
 resolutions: ["10m"]
 data-sources: ["Sentinel-1"]
-default: ["default"]
-verifications: ["cites literature"]
+default: ["custom"]
 examples:
     - zoom: 13
       lat: 44.68397
       lng: 12.16993
       datasetId: S1_CDAS_IW_VVVH
-      fromTime: "2017-01-01T00:00:00.000Z"
-      toTime: "2018-08-28T23:59:59.999Z"
+      fromTime: "2018-04-20T00:00:00.000Z"
+      toTime: "2018-08-22T23:59:59.999Z"
 ---
 
 ## General description of the script
@@ -44,7 +43,7 @@ The images below are composed as:
 
 ![The script example 1](fig/2018-04-24.jpg)
 
-2. Ferrara, Italy on May 5th, 2018
+2. Ferrara, Italy on May 18th, 2018
 
 ![The script example 2](fig/2018-05-18.jpg)
 
@@ -52,10 +51,14 @@ The images below are composed as:
 
 ![The script example 3](fig/2018-06-17.jpg)
 
-4. Ferrara, Italy on July 7th, 2018
+4. Ferrara, Italy on July 17th, 2018
 
-![The script example 3](fig/2018-07-17.jpg)
+![The script example 4](fig/2018-07-17.jpg)
 
 5. Ferrara, Italy on August 22nd, 2018
 
-![The script example 3](fig/2018-08-22.jpg)
+![The script example 5](fig/2018-08-22.jpg)
+
+## Changelog
+
+- 2026-12-18: Set the example time range to 2018-04-20 → 2018-08-22, the dates of figure 5, because the script compares the oldest and newest scenes in the range. Fixed two image captions (May 18th, July 17th) and alt texts.

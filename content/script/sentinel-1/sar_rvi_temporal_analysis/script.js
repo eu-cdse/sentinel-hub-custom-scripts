@@ -60,7 +60,7 @@ function preProcessScenes(collections) {
                 orbitDateFrom.getTime() >=
                 collections.to.getTime() - 3 * 31 * 24 * 3600 * 1000
             );
-        },
+        }
     );
     return collections;
 }

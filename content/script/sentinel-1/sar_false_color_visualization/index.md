@@ -5,7 +5,7 @@ types: ["composite"]
 domains: ["preprocessing"]
 resolutions: ["10m"]
 data-sources: ["Sentinel-1"]
-default: ["default"]
+default: ["custom"]
 examples:
     - zoom: 12
       lat: -5.831
@@ -20,11 +20,11 @@ examples:
 The script visualizes Earth surface in False Color from Sentinel-1 data.  
 It helps in maritime monitoring (such as ice monitoring, ship monitoring) land monitoring (agriculture, deforestation), and emergency management (flood monitoring, volcano monitoring).
 
-## Contributors:
+## Contributors
 
 - [Annamaria Luongo](https://twitter.com/annamaria_84)
 
-## Examples non-ehanced:
+## Examples non-enhanced
 
 ### Veira glacier
 
@@ -54,7 +54,7 @@ It helps in maritime monitoring (such as ice monitoring, ship monitoring) land m
 
 ![Mangrove](fig/mangrove.png)
 
-## Examples enhanced:
+## Examples enhanced
 
 ### Gange delta
 
@@ -85,3 +85,7 @@ It helps in maritime monitoring (such as ice monitoring, ship monitoring) land m
 - [Iceland in winter](<https://apps.sentinel-hub.com/eo-browser/?lat=64.975&lng=-19.067&zoom=7&time=2019-01-14&preset=CUSTOM&datasource=Sentinel-1%20AWS%20(S1-AWS-IW-VVVH)&layers=VV,VH,HH&evalscript=Ly8gKioqCi8vIFNBUiBFbmhhbmNlZCBGYWxzZSBDb2xvciBWaXN1YWxpemF0aW9uCi8vIFRoZSBzY3JpcHQgdmlzdWFsaXplcyBFYXJ0aCBzdXJmYWNlIGluIEZhbHNlIENvbG9yIGZyb20gU2VudGluZWwtMSBkYXRhLiAgCi8vIEZvciB1c2UgaW4gU2luZXJnaXNlIEVPIEJyb3dzZXIgKGh0dHA6Ly9hcHBzLnNlbnRpbmVsLWh1Yi5jb20vZW8tYnJvd3NlcikuCi8vIEF1dGhvcjogQW5uYW1hcmlhIEx1b25nbyAoVHdpdHRlcjogQGFubmFtYXJpYV84NCwgd3d3LmxpbmtlZGluLmNvbS9pbi9hbm5hbWFyaWEtbHVvbmdvLVJTKSwgCi8vIENDIEJZIDQuMCBJbnRlcm5hdGlvbmFsIC0gaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8KLy8gKioqCgovLyBTQVIgRW5oYW5jZWQgRmFsc2UgQ29sb3IgVmlzdWFsaXphdGlvbiAtIHNjcmlwdC4KYzEgPSAxMGUtNDsKYzIgPSAwLjAxOwpjMyA9IDAuMDI7CmM0ID0gMC4wMzsKYzUgPSAwLjA0NTsKYzYgPSAwLjA1OwpjNyA9IDAuOTsKYzggPSAwLjI1OwoKYmFuZDEgPSBjNCArIE1hdGgubG9nIChjMSAtIE1hdGgubG9nIChjNiAvIChjMyArIDIuNSAqIFZWKSkgKyBNYXRoLmxvZyAoYzYgLyAoYzMgKyAxLjUgKiBWSCkpKTsKYmFuZDIgPSBjNiArIE1hdGguZXhwIChjOCAqIChNYXRoLmxvZyAoYzIgKyAyICogVlYpICsgTWF0aC5sb2cgKGMzICsgNyAqIFZIKSkpOwpiYW5kMyA9IDAuOCAtIE1hdGgubG9nIChjNiAvIChjNSAtIGM3ICogVlYpKTsKCnJldHVybiBbYmFuZDEsYmFuZDIsYmFuZDNdOyAKCgo%3D>)
 
 ![Iceland summer](fig/iceland2.png)
+
+## Changelog
+
+- 2026-12-18: Fixed a typo in a heading and removed trailing colons from headings.

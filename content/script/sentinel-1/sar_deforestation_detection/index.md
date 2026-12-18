@@ -5,7 +5,7 @@ domains: ["forest", "vegetation"]
 types: ["classification"]
 resolutions: ["10m"]
 data-sources: ["Sentinel-1"]
-default: ["default"]
+default: ["custom"]
 examples:
     - zoom: 10
       lat: -3.1254
@@ -38,3 +38,7 @@ The images show several zones of Borneo, in areas affected by palm oil deforesta
 ![The script example 2](fig/image2.png)
 
 ![The script example 3](fig/image3.png)
+
+## Changelog
+
+- 2026-12-18: Declared `evaluatePixel` as a function declaration instead of a `const` function expression, as in the other scripts. Output unchanged.

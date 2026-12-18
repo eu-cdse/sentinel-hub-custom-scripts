@@ -154,12 +154,12 @@ function evaluatePixel(samples, scenes) {
             stretch(
                 2.8 * B04[bestRatio] + 0.1 * B05[bestRatio],
                 stretchMin,
-                stretchMax,
+                stretchMax
             ),
             stretch(
                 2.8 * B03[bestRatio] + 0.15 * B08[bestRatio],
                 stretchMin,
-                stretchMax,
+                stretchMax
             ),
             stretch(2.8 * B02[bestRatio], stretchMin, stretchMax),
         ];
@@ -173,12 +173,12 @@ function evaluatePixel(samples, scenes) {
             stretch(
                 2.8 * highB04[bestRatio] + 0.1 * highB05[bestRatio],
                 stretchMin,
-                stretchMax,
+                stretchMax
             ),
             stretch(
                 2.8 * highB03[bestRatio] + 0.15 * highB08[bestRatio],
                 stretchMin,
-                stretchMax,
+                stretchMax
             ),
             stretch(2.8 * highB02[bestRatio], stretchMin, stretchMax),
         ];
@@ -205,7 +205,7 @@ function preProcessScenes(collections) {
                 collections.to.getTime() -
                     numberOfMonthsToUse * 31 * 24 * 3600 * 1000
             );
-        },
+        }
     );
     return collections;
 }

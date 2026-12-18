@@ -159,7 +159,7 @@ function getColors(type, index, min, max, isSentinel3Flh) {
                     max - (max - min) / 3,
                     max,
                 ],
-                palette,
+                palette
             );
             break;
         case "tss":
@@ -234,7 +234,7 @@ function isWater(
     waterMax,
     cloudMax,
     isSentinel3,
-    samples,
+    samples
 ) {
     if (selectedWatermaskIndices.length === 0) {
         return true;
@@ -292,7 +292,7 @@ function getBackground(background, naturalIndex, opacity, samples) {
               backgroundLayer,
               getEval(naturalIndex, samples),
               alpha,
-              100 - alpha,
+              100 - alpha
           );
 }
 
@@ -309,7 +309,7 @@ function getForeground(
     backgroundLayer,
     naturalIndex,
     opacity,
-    samples,
+    samples
 ) {
     let layer;
     const alpha = parseInt(opacity * 100);
@@ -351,7 +351,7 @@ function getValue(params, samples) {
         background,
         indices.natural,
         params.backgroundOpacity,
-        samples,
+        samples
     );
     // Decide whether the pixel can be assumed as water
     // Return background layer if it is not water
@@ -361,7 +361,7 @@ function getValue(params, samples) {
         params.waterMax,
         params.cloudMax,
         isSentinel3,
-        samples,
+        samples
     );
     const dummyOut = Array(nOut).fill(NaN);
     if (waterMask) {
@@ -380,7 +380,7 @@ function getValue(params, samples) {
                 backgroundLayer,
                 indices.natural,
                 foregroundOpacity,
-                samples,
+                samples
             ),
             index: dummyOut,
             browserStats: dummyOut.concat(0),
@@ -400,7 +400,7 @@ function getValue(params, samples) {
             chlIndex,
             params.chlMin,
             params.chlMax,
-            isSentinel3 && alg === "flh",
+            isSentinel3 && alg === "flh"
         );
     }
     // Define the sediment layer if needed
@@ -437,13 +437,13 @@ function getValue(params, samples) {
                   value,
                   backgroundLayer,
                   foregroundAlpha,
-                  100 - foregroundAlpha,
+                  100 - foregroundAlpha
               );
     return {
         default: imgVals,
         index: outIndices,
         browserStats: outIndices.concat(
-            isCloud(params.cloudMax, isSentinel3, samples),
+            isCloud(params.cloudMax, isSentinel3, samples)
         ),
         dataMask: [samples.dataMask],
     };

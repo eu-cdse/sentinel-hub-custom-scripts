@@ -122,7 +122,7 @@ function evaluatePixel(samples, scenes) {
 function preProcessScenes(collections) {
     var scenes = collections.scenes.orbits;
     scenes = scenes.sort(
-        (s1, s2) => new Date(s2.dateFrom) - new Date(s1.dateFrom),
+        (s1, s2) => new Date(s2.dateFrom) - new Date(s1.dateFrom)
     );
     var latest_scene = new Date(scenes[0].dateFrom);
     collections.scenes.orbits = collections.scenes.orbits.filter(
@@ -131,7 +131,7 @@ function preProcessScenes(collections) {
                 new Date(scene.dateFrom) >=
                 latest_scene - numberOfMonthsToUse * 31 * 24 * 3600 * 1000
             );
-        },
+        }
     );
     return collections;
 }

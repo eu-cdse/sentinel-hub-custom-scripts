@@ -3,9 +3,9 @@ title: "SAR-Ice: A Sea Ice RGB Composite"
 evalscripts: ["script.js"]
 domains: ["water", "snow and ice"]
 types: ["composite"]
-resolutions: ["10m"]
+resolutions: ["40m"]
 data-sources: ["Sentinel-1"]
-default: ["default"]
+default: ["custom"]
 verifications: ["cites literature"]
 examples:
     - zoom: 9
@@ -18,7 +18,7 @@ examples:
 
 ## General description of the script
 
-Sentinel 1 A and B SAR-C data is the most important sources of information for operational ice-charting in many marine institutes nowadays. However, because of the lack of a good way to visualize data, only one of the polarizations (usually co-polarization) is used in EW (and sometimes IW) data stripes, and hence some important information can be overlooked.
+Sentinel 1 A and B SAR-C data are the most important sources of information for operational ice-charting in many marine institutes nowadays. However, because of the lack of a good way to visualize data, only one of the polarizations (usually co-polarization) is used in EW (and sometimes IW) data stripes, and hence some important information can be overlooked.
 With this new composite we developed, we propose a way to combine both co- and cross-polarization data into one single image, not only keeping the ice features easily distinguishable, but also showing clearly different states of the sea and sea-ice that are difficult to see in single band images.
 The audience that will find the composite most useful is anyone who needs to discriminate various features and state of the water and sea ice, for example ship navigators, national ice services and meteorologists on duty, cryosphere field scientists and winter sports enthusiasts.
 
@@ -28,7 +28,7 @@ The following description is showing how to build the composite from Sentinel-1A
 **Basic recipe**
 
 Most sea-ice information in SAR data are usually available on the co-polarization channels, HH in the Sentinel-1 EW mode case. As we want this composite to be easily relatable to its main application, we want the sea and sea ice to be mostly in the blue spectrum. Peculiar features should be shown in red.
-Hence, the RGB channels are populated in the follow fashion:
+Hence, the RGB channels are populated in the following fashion:
 
 - Red is HV
 - Blue is HH
@@ -37,14 +37,14 @@ Hence, the RGB channels are populated in the follow fashion:
 **Enhancements**
 
 In order to make the image visually optimal, some enhancements are to be performed in combination with the recipe above.
-First we apply the square root on the HH and HV channels and apply a little offset do dampen the effect of the grain noise on data:
+First we apply the square root on the HH and HV channels and apply a little offset to dampen the effect of the grain noise on data:
 
                 V_m = sqrt(HV + 0.002)
 
 Then the following values are chosen to normalize the results:
 
 - Red: Min value is 0.02, max is 0.10
-- Green: Min is 0, max is 0.6
+- Green: Min is 0, max is 0.06
 - Blue: Min is 0, max is 0.32
 
 And finally a gamma correction with value 1.1 is applied to make the resulting image slightly brighter.
@@ -57,7 +57,7 @@ The mixture used for green was chosen to keep Red and Blue dominant while keepin
 
 where G is the resulting green channel.
 
-**Notes on the implementation of the composite on EOBrowser**
+**Notes on the original implementation in EO Browser (2020)**
 
 During the implementation of the composite on the EOBrowser, some limitations appeared:
 
@@ -97,7 +97,7 @@ The more flat the horizontal surface is, the less emitted radiation will reach b
 
 2. Flat ice / rough ice
 
-Same principle will apply for the flat and rough ice with one difference: since the surface will contain ice, air bubbles and snow crystals, portion of the return signal will be more vertically polarised therefore HV will intensify and the area will have more red shade. In C-band frequency radar waves penetrated through the dry snow, so it is nearly invisible. Flat surface ice will appear dark blue, but roughened young ice types like ìpancakeî ice will have significantly higher intensity and produce a bright blue shade. This process is especially apparent in the marginal ice zone (the edge of the ice pack) where disturbed young ice meets flat floes frozen together. You can still see the ridges where floes connect to each other!
+Same principle will apply for the flat and rough ice with one difference: since the surface will contain ice, air bubbles and snow crystals, portion of the return signal will be more vertically polarised therefore HV will intensify and the area will have more red shade. In C-band frequency radar waves penetrated through the dry snow, so it is nearly invisible. Flat surface ice will appear dark blue, but roughened young ice types like "pancake" ice will have significantly higher intensity and produce a bright blue shade. This process is especially apparent in the marginal ice zone (the edge of the ice pack) where disturbed young ice meets flat floes frozen together. You can still see the ridges where floes connect to each other!
 ![Flat ice / rough ice](fig/sar-ice2.png)
 
 3. First year ice / multi year ice (winter time)
@@ -107,7 +107,7 @@ In winter using both, co- and cross polarised SAR measurements helps discriminat
 
 4. Polynyas and leads
 
-Polynyas are regions of open water which occur when winds push sea ice away from the coast, which create the interface between very cold air and open water. Due to vicinity of the open water the air in the region is supersaturated and eventually moisture begins to condensate on the surface of the ice forming features called frost flowers (FF). FF formation draws salty solution called brine from the surface of the sea ice and they are made of mostly the ice crystals. This causes a strong increase in HV response. It will give the area a bright yellow or orange colour on our composite and they can be easily spotted among the more darker regions of surrounding water and sea ice. For more details on the FF formation process see D. Islefson et al, 2018.
+Polynyas are regions of open water which occur when winds push sea ice away from the coast, which create the interface between very cold air and open water. Due to vicinity of the open water the air in the region is supersaturated and eventually moisture begins to condensate on the surface of the ice forming features called frost flowers (FF). FF formation draws salty solution called brine from the surface of the sea ice and they are made of mostly the ice crystals. This causes a strong increase in HV response. It will give the area a bright yellow or orange colour on our composite and they can be easily spotted among the more darker regions of surrounding water and sea ice. For more details on the FF formation process see D. Isleifson et al, 2018.
 
 An example of such situation occurred in Chosha bay in Barents sea in February 2018. During relatively calm and cold days a lot of young ice formed in the bay. Under strong winds coming from the land a polynya has formed. The winter temperatures in the area are well below zero degrees Celsius. A brine appears on the surface of a growing ice, and after few days, when enough brine should have been available at the surface of the ice, a sudden increase in HV has occurred, which was most likely due to the appearance of frost flowers.
 Same process happens in the new formed leads, which are cracks in the ice cover due to ice drift.
@@ -123,5 +123,9 @@ At the young stage of the river ice formation, the composite colour will be dark
 ## References
 
 - A. S. Komarov and M. Buehner, "Detection of First-Year and Multi-Year Sea Ice from Dual-Polarization SAR Images Under Cold Conditions," in IEEE Transactions on Geoscience and Remote Sensing, vol. 57, no. 11, pp. 9109-9123, Nov. 2019. doi: 10.1109/TGRS.2019.2924868
-- Gupta, Mukesh; Scharien, Randall K.; Barber, David G. ìC-Band Polarimetric Coherences and Ratios for Discriminating Sea Ice Roughnessî, International Journal of Oceanography, 2013. doi: 10.1155/2013/567182
-- Dustin Isleifson et al, ìInvestigations into Frost Flower Physical Characteristics and the C-Band Scattering Responseî, June 2018, Remote Sensing 10(7):991, doi: 10.3390/rs10070991
+- Gupta, Mukesh; Scharien, Randall K.; Barber, David G. "C-Band Polarimetric Coherences and Ratios for Discriminating Sea Ice Roughness", International Journal of Oceanography, 2013. doi: 10.1155/2013/567182
+- Dustin Isleifson et al, "Investigations into Frost Flower Physical Characteristics and the C-Band Scattering Response", June 2018, Remote Sensing 10(7):991, doi: 10.3390/rs10070991
+
+## Changelog
+
+- 2026-12-18: Corrected the green channel maximum in the text to 0.06, matching the script and the figures. Marked the EO Browser implementation notes as historical. Fixed garbled quotation marks, an author name and typos.

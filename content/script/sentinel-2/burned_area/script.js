@@ -22,7 +22,7 @@ function preProcessScenes(collections) {
         function (orbit) {
             var orbitDateFrom = orbit.dateFrom.split("T")[0];
             return allowedDates.includes(orbitDateFrom);
-        },
+        }
     );
     return collections;
 }
@@ -65,12 +65,12 @@ function evaluatePixel(samples, scenes) {
         stretch(
             2.8 * samples[0].B04 + 0.1 * samples[0].B05,
             stretchMin,
-            stretchMax,
+            stretchMax
         ),
         stretch(
             2.8 * samples[0].B03 + 0.15 * samples[0].B08,
             stretchMin,
-            stretchMax,
+            stretchMax
         ),
         stretch(2.8 * samples[0].B02, stretchMin, stretchMax),
     ];
@@ -78,12 +78,12 @@ function evaluatePixel(samples, scenes) {
         stretch(
             2.8 * samples[0].B04 + 0.1 * samples[0].B05,
             stretchMin,
-            stretchMax,
+            stretchMax
         ) + 0.5,
         stretch(
             2.8 * samples[0].B03 + 0.15 * samples[0].B08,
             stretchMin,
-            stretchMax,
+            stretchMax
         ) + 0.5,
         stretch(2.8 * samples[0].B02, stretchMin, stretchMax),
     ];
@@ -91,12 +91,12 @@ function evaluatePixel(samples, scenes) {
         stretch(
             2.8 * samples[0].B04 + 0.1 * samples[0].B05,
             stretchMin,
-            stretchMax,
+            stretchMax
         ) + 0.5,
         stretch(
             2.8 * samples[0].B03 + 0.15 * samples[0].B08,
             stretchMin,
-            stretchMax,
+            stretchMax
         ),
         stretch(2.8 * samples[0].B02, stretchMin, stretchMax),
     ];

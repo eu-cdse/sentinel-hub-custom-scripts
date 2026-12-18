@@ -82,7 +82,7 @@ function preProcessScenes(collections) {
                 orbitDateFrom.getTime() >=
                 collections.to.getTime() - 3 * 3 * 30 * 24 * 3600 * 1000 // Last 9 months
             );
-        },
+        }
     );
     return collections;
 }

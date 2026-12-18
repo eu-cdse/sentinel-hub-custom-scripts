@@ -1,4 +1,5 @@
 //VERSION=3
+// Reference: Bhogapurapu, N., Dey, S., Mandal, D., Bhattacharya, A., Karthikeyan, L., McNairn, H. and Rao, Y.S., 2022. Soil moisture retrieval over croplands using dual-pol L-band GRD SAR data. Remote Sensing of Environment, 271, p.112900.
 function setup() {
     return {
         input: ["VV", "VH", "dataMask"],
@@ -36,7 +37,7 @@ function evaluatePixel(samples) {
     // m = (1-q)/(1+q)
     // normalized co-pol intensity parameter beta
     // beta = 1/(1+q)
-    // Dual-pol radar vegetation indec DpRVIc = 1-(m*beta)
+    // Dual-pol radar vegetation index DpRVIc = 1-(m*beta)
     // It can be also written directly in terms of q as follows
     let N = q * (q + 3);
     let D = (q + 1) * (q + 1);

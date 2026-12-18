@@ -40,7 +40,7 @@ function evaluatePixel(samples) {
             Math.log(
                 c1 -
                     Math.log(c6 / (c3 + 2.5 * VV)) +
-                    Math.log(c6 / (c3 + 1.5 * VH)),
+                    Math.log(c6 / (c3 + 1.5 * VH))
             );
         var band2 =
             c6 + Math.exp(c8 * (Math.log(c2 + 2 * VV) + Math.log(c3 + 7 * VH)));

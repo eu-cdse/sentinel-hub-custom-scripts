@@ -44,6 +44,6 @@ function evaluatePixel(samples) {
             zero_color, // divergent step at zero
             high_color,
             overflow_color, // uncomment to see overflows
-        ],
+        ]
     );
 }

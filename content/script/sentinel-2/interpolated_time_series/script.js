@@ -8,7 +8,7 @@ var sampled_dates = splitDateIntoEqualIntervals(
     start_date,
     end_date,
     36,
-    1000 * 60 * 60 * 24,
+    1000 * 60 * 60 * 24
 ).map((d) => withoutTime(d));
 
 // Defaults
@@ -110,7 +110,7 @@ function lininterp(x_arr, xp_arr, fp_arr) {
             xp_arr[interval],
             fp_arr[interval],
             xp_arr[interval + 1],
-            fp_arr[interval + 1],
+            fp_arr[interval + 1]
         );
         if (interp_val < default_band_values["min_value"]) {
             quality_mask.push(default_mask_values["interp_raised"]);
@@ -127,7 +127,7 @@ function splitDateIntoEqualIntervals(
     startDate,
     endDate,
     numberOfIntervals,
-    roundCoefficient,
+    roundCoefficient
 ) {
     let diff = endDate.getTime() - startDate.getTime();
     let intervalLength = diff / numberOfIntervals;
@@ -136,7 +136,7 @@ function splitDateIntoEqualIntervals(
     for (let i = 0; i < numberOfIntervals; i++) {
         let ndate = new Date(startDate.getTime() + i * intervalLength);
         ndate = new Date(
-            Math.round(ndate.getTime() / roundCoefficient) * roundCoefficient,
+            Math.round(ndate.getTime() / roundCoefficient) * roundCoefficient
         );
         ndate = new Date(ndate.getTime() + ndate.getTimezoneOffset() * 60000);
         intervals.push(ndate);
@@ -247,7 +247,7 @@ function evaluatePixel(samples, scenes) {
         var [band_data, mask_data] = lininterp(
             sampled_dates,
             valid_dates,
-            valid_samples[band],
+            valid_samples[band]
         );
         if (i > 0) {
             var old_mask_data = interpolated_output[qmask];
@@ -266,11 +266,11 @@ function evaluatePixel(samples, scenes) {
         for (var i = 0; i < output_bands.length - 1; i++) {
             var band = output_bands[i];
             interpolated_output[band] = new Array(
-                interpolated_output[band].length,
+                interpolated_output[band].length
             ).fill(default_band_values["no_data"]);
         }
         interpolated_output[qmask] = new Array(
-            interpolated_output[qmask].length,
+            interpolated_output[qmask].length
         ).fill(default_mask_values["no_data"]);
     }
 

@@ -44,7 +44,7 @@ function preProcessScenes(collections) {
                 orbitDateFrom.getTime() >=
                 collections.to.getTime() - 36 * 30 * 24 * 3600 * 1000
             ); // Data from 36 months to current date
-        },
+        }
     );
     return collections;
 }

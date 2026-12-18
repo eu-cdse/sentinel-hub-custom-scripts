@@ -22,7 +22,7 @@ function evaluatePixel(
     inputData,
     inputMetadata,
     customData,
-    outputMetadata,
+    outputMetadata
 ) {
     var s1_1 = samples.s1_t1[0]; //Assigns S1 data from t1
     var s1_2 = samples.s1_t2[0]; //Assigns S1 data from t2

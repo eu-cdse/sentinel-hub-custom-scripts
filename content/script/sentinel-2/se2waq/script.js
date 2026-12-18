@@ -81,27 +81,27 @@ function evaluatePixel(sample) {
         switch (FLAGparam) {
             case 0:
                 return colorBlend(Chl_a, scaleChl_a, colorScale).concat(
-                    sample.dataMask,
+                    sample.dataMask
                 );
             case 1:
                 return colorBlend(Cya, scaleCya, colorScale).concat(
-                    sample.dataMask,
+                    sample.dataMask
                 );
             case 2:
                 return colorBlend(Turb, scaleTurb, colorScale).concat(
-                    sample.dataMask,
+                    sample.dataMask
                 );
             case 3:
                 return colorBlend(CDOM, scaleCDOM, colorScale).concat(
-                    sample.dataMask,
+                    sample.dataMask
                 );
             case 4:
                 return colorBlend(DOC, scaleDOC, colorScale).concat(
-                    sample.dataMask,
+                    sample.dataMask
                 );
             case 5:
                 return colorBlend(Color, scaleColor, colorScale).concat(
-                    sample.dataMask,
+                    sample.dataMask
                 );
             default:
                 return TrueColor.concat(sample.dataMask);

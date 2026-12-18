@@ -31,7 +31,7 @@ function evaluatePixel(samples) {
             0.85 * samples.B07 +
             0.12 * samples.B08 +
             0.07 * samples.B09 +
-            0.04 * samples.B10,
+            0.04 * samples.B10
     );
     var green = Math.log(
         1.0 +
@@ -42,7 +42,7 @@ function evaluatePixel(samples) {
             0.38 * samples.B07 +
             0.04 * samples.B08 +
             0.03 * samples.B09 +
-            0.02 * samples.B10,
+            0.02 * samples.B10
     );
     var blue = Math.log(
         1.0 +
@@ -50,7 +50,7 @@ function evaluatePixel(samples) {
             0.28 * samples.B02 +
             1.77 * samples.B03 +
             0.47 * samples.B04 +
-            0.16 * samples.B05,
+            0.16 * samples.B05
     );
 
     return [red, green, blue];

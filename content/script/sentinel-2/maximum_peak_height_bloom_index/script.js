@@ -100,7 +100,7 @@ function evaluatePixel(sample) {
         sample.B02,
         sample.B08,
         sample.B11,
-        sample.B12,
+        sample.B12
     );
 
     // True color representation
@@ -109,7 +109,7 @@ function evaluatePixel(sample) {
     // Bloom index
     var bloom_index = Switch(
         MCI(sample.B04, sample.B05, sample.B06),
-        FAI(sample.B04, sample.B06, sample.B08),
+        FAI(sample.B04, sample.B06, sample.B08)
     );
 
     //Compressed index

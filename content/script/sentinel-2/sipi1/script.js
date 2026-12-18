@@ -27,7 +27,7 @@ function evaluatePixel(sample) {
             [1, 1, 0],
             [0.8, 0.8, 0.8],
             [1, 1, 1],
-        ],
+        ]
     );
 
     return imgVals.concat(sample.dataMask);

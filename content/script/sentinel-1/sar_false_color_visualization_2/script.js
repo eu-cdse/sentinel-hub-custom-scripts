@@ -1,7 +1,6 @@
 //VERSION=3
 // Sentinel-1 False-Color Visualization V1.0.0
 // Twitter: Pierre Markuse (@pierre_markuse)
-// Website: https://pierre-markuse.net/
 // CC BY 4.0 International - https://creativecommons.org/licenses/by/4.0/
 
 function setup() {

@@ -5,7 +5,7 @@ domains: ["forest", "disasters"]
 types: ["composite"]
 resolutions: ["10m"]
 data-sources: ["Sentinel-1"]
-default: ["default"]
+default: ["custom"]
 examples:
     - zoom: 12
       lat: 53.7405
